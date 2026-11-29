@@ -2,10 +2,13 @@
 
 from __future__ import annotations
 
+import gzip
+import io
 import re
 import sys
 import urllib.error
 import urllib.request
+import zlib
 from concurrent.futures import ThreadPoolExecutor
 from functools import lru_cache
 from html import unescape
@@ -34,6 +37,7 @@ _MEDIUM_PAYWALL = re.compile(
 )
 _UNKNOWN_ACCESS_URLS: set[str] = set()
 _UNKNOWN_LOCK = Lock()
+_MAX_PAGE_BYTES = 1_500_000
 
 
 class _PageText(HTMLParser):
@@ -74,6 +78,31 @@ def page_requires_payment(html: str, url: str = "") -> bool:
                 or (medium_article and _MEDIUM_PAYWALL.search(plain)))
 
 
+def _read_page_html(response) -> str:
+    """Decode HTTP content encoding before inspecting article text."""
+    body = response.read(_MAX_PAGE_BYTES + 1)
+    if len(body) > _MAX_PAGE_BYTES:
+        raise ValueError("Page response exceeds inspection limit")
+    headers = getattr(response, "headers", None)
+    encoding_header = headers.get("Content-Encoding", "") if headers else ""
+    for encoding in reversed([part.strip().lower() for part in encoding_header.split(",")]):
+        if encoding in {"", "identity"}:
+            continue
+        if encoding in {"gzip", "x-gzip"}:
+            with gzip.GzipFile(fileobj=io.BytesIO(body)) as stream:
+                body = stream.read(_MAX_PAGE_BYTES + 1)
+        elif encoding == "deflate":
+            decoder = zlib.decompressobj()
+            body = decoder.decompress(body, _MAX_PAGE_BYTES + 1)
+            if not decoder.eof or decoder.unused_data:
+                raise ValueError("Incomplete or invalid deflate response")
+        else:
+            raise ValueError(f"Unsupported content encoding: {encoding}")
+        if len(body) > _MAX_PAGE_BYTES:
+            raise ValueError("Decoded page exceeds inspection limit")
+    return body.decode("utf-8", "replace")
+
+
 @lru_cache(maxsize=512)
 def source_requires_payment(url: str) -> bool:
     """Treat fetch failures as unknown; an HTTP 403 can be a bot block."""
@@ -82,8 +111,8 @@ def source_requires_payment(url: str) -> bool:
     )
     try:
         with urllib.request.urlopen(request, timeout=8) as response:
-            html = response.read(1_500_000).decode("utf-8", "replace")
-    except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError, OSError):
+            html = _read_page_html(response)
+    except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError, OSError, EOFError, ValueError, zlib.error):
         with _UNKNOWN_LOCK:
             _UNKNOWN_ACCESS_URLS.add(url)
         return False
