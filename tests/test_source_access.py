@@ -1,9 +1,11 @@
 """A paid original cannot enter an AI article as a clickable source."""
 
-import sys
+import gzip
 import io
+import sys
 import unittest
 import urllib.error
+import zlib
 from contextlib import redirect_stderr
 from io import BytesIO
 from pathlib import Path
@@ -15,6 +17,41 @@ from source_access import log_unknown_selected, page_requires_payment, source_re
 
 
 class SourceAccessTests(unittest.TestCase):
+    def test_gzip_publisher_page_is_checked_after_decompression(self):
+        class GzipResponse(BytesIO):
+            headers = {"Content-Encoding": "gzip"}
+
+        paid_url = "https://example.com/gzip-paid-article"
+        paid_html = b'<h2 class="paywall-title">This post is for paid subscribers</h2>'
+        with patch("source_access.urllib.request.urlopen", return_value=GzipResponse(gzip.compress(paid_html))):
+            self.assertTrue(source_requires_payment(paid_url))
+
+        free_url = "https://example.com/gzip-free-article"
+        free_html = b"<h1>Free article</h1><p>The full story is readable.</p>"
+        with patch("source_access.urllib.request.urlopen", return_value=GzipResponse(gzip.compress(free_html))):
+            self.assertFalse(source_requires_payment(free_url))
+
+    def test_deflate_publisher_page_is_checked_after_decompression(self):
+        class DeflateResponse(BytesIO):
+            headers = {"Content-Encoding": "deflate"}
+
+        url = "https://example.com/deflate-paid-article"
+        html = b'<script type="application/ld+json">{"isAccessibleForFree":false}</script>'
+        with patch("source_access.urllib.request.urlopen", return_value=DeflateResponse(zlib.compress(html))):
+            self.assertTrue(source_requires_payment(url))
+
+    def test_invalid_gzip_is_recorded_as_unknown(self):
+        class GzipResponse(BytesIO):
+            headers = {"Content-Encoding": "gzip"}
+
+        url = "https://example.com/invalid-gzip-article"
+        with patch("source_access.urllib.request.urlopen", return_value=GzipResponse(b"not a gzip body")):
+            self.assertFalse(source_requires_payment(url))
+        output = io.StringIO()
+        with redirect_stderr(output):
+            log_unknown_selected([{"url": url}])
+        self.assertIn(url, output.getvalue())
+
     def test_article_level_paid_marker_excludes_paid_post_but_keeps_free_post(self):
         paid = '<script type="application/ld+json">{"isAccessibleForFree":false}</script>'
         free = '<script type="application/ld+json">{"isAccessibleForFree":true}</script>'
