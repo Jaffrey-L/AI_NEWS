@@ -1,0 +1,276 @@
+{
+  "title": "本周AI观察：从“更会说”转向“可验证、可编辑、可下放”",
+  "subtitle": "2026-11-23 至 2026-11-29：大公司在评估与验证上加码，前沿模型把能力外溢到科研与设计，企业侧则开始重新计算自建推理的成本门槛",
+  "sections": [
+    {
+      "heading": "一、评估的焦点变了：不是更聪明，而是能否面对“没有标准答案”",
+      "paragraphs": [
+        {
+          "text": "本周最值得注意的并非某个模型分数，而是Google Research把“社交推理”当成一个需要专门评估框架的问题提出。其核心洞见是助手只通过用户的主观叙述接触事件，因此“他人的动机”这类属性天然缺少可验证的真值，团队用多智能体模拟、带隐藏动机的可控实体以及可调的用户认知滤镜来构造评估。对实际使用的影响在于：如果你的助手在情感、职场、人际建议上表现飘忽，这可能不是提示词问题，而是这类任务本身缺乏可核对的基准。",
+          "citations": [
+            {
+              "sourceId": "S1",
+              "evidence": "it requires setups where the assistant learns"
+            }
+          ]
+        },
+        {
+          "text": "值得注意的是研究者举的反例：模型在用户明确描述一位有帮助的同伴时仍给出“potentially harsh counsel”。这说明日常场景的失误往往不是知识欠缺，而是对用户视角的过度采信或误读。判断上，我认为2026年末的一个分水岭是：评估正从“答对率”转向“在信息不完整、叙述有偏时是否稳健”，这会直接改变产品里该不该让助手对人际问题下强结论。",
+          "citations": [
+            {
+              "sourceId": "S1",
+              "evidence": "the evaluated model offers potentially harsh counsel"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "二、可验证性成为科研与算法工作的通用脚手架",
+      "paragraphs": [
+        {
+          "text": "同样的思路出现在DeepMind的量子算法工作上：由于资源密集的量子电路无法在经典计算机或当今小型量子处理器上实测，团队只能靠数学证明其正确性，并用Lean形式化定理证明器逐条验证智能体团队的结果。这里的关键不是“AI发现了算法”，而是把AI搜索嵌进一个可被机器检查的证明流程，从而把多年手工设计压缩下来。",
+          "citations": [
+            {
+              "sourceId": "S8",
+              "evidence": "Because we cannot test resource-intensive quantum circuits"
+            }
+          ]
+        },
+        {
+          "text": "具体收益也给了数字化锚点：聚变相关电路的计算成本降低11.8倍、所需纠错量子比特从5650降到4338，另有Grover实现2.57倍、arcsin 290倍的加速。我倾向于认为，这类“智能体+形式验证”的组合会成为高价值科研场景的标准配方，因为它的产出可被第三方复核，而不是只能相信模型自述。",
+          "citations": [
+            {
+              "sourceId": "S8",
+              "evidence": "We found a quantum circuit that helps"
+            }
+          ]
+        },
+        {
+          "text": "OpenAI的蛋白质设计披露延续了同一逻辑，但把可验证性放在实验台上：GPT-6系列仅靠推理和代码就能设计蛋白质形状与序列，不调用专门的生物模型，且基于GPT-6.2设计的蛋白在五个靶点上显示出结合证据。真正有分量的不是“通用模型打败专用模型”的口号，而是实验室结合证据这一外部检验。",
+          "citations": [
+            {
+              "sourceId": "S6",
+              "evidence": "proteins based on GPT‑6.2’s designs showed evidence"
+            }
+          ]
+        },
+        {
+          "text": "不过需要分清事实与推断：文中明确说专用模型仍参与提供序列和筛选候选，因此“完全取代专用工具链”目前没有资料支撑。更稳妥的解读是通用模型正在成为科研工作流的编排层与生成层，专用模型退到验证与筛选位置。",
+          "citations": [
+            {
+              "sourceId": "S6",
+              "evidence": "Specialized models helped supply sequences and select"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "三、创作侧：代码化产物比“一张图”更有长期价值",
+      "paragraphs": [
+        {
+          "text": "Simon Willison的实践给出了一个我在本周最认同的产品判断：2026年下半年前沿模型在视觉推理与设计上明显变强，但真正的差异点是产物以代码定义，因而可继续编辑，不会陷入“文字输入、图像输出”反复迭代的怪圈。他用Gemini 4 Neon生成SVG海报，过程中仍需人工指出文字溢出胶囊形状等问题，说明迭代回路依然存在，只是编辑对象从提示词变成了文件本身。",
+          "citations": [
+            {
+              "sourceId": "S2",
+              "evidence": "because these images are defined using code"
+            }
+          ]
+        },
+        {
+          "text": "他还强调这类能力不止于SVG：接入编码智能体环境后，模型可执行代码产出图像文件、HTML/CSS、Canvas、Blender脚本乃至PDF。对实际工作流的含义是，设计交付物应尽量选择“可被diff”的格式；对团队而言，这意味着评审、版本管理与合规审查都能沿用软件流程，而不是困在图片资产里。",
+          "citations": [
+            {
+              "sourceId": "S2",
+              "evidence": "any image mechanism that can be represented"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "四、企业落地：成本门槛与多智能体通信的两种现实",
+      "paragraphs": [
+        {
+          "text": "Clay的案例提供了企业侧最实在的一条经验：自建或后训练小模型并非越早越好，Jeff Barg把阈值放在1000万到1亿美元推理支出之间，并指出两类常见错误——试图在单一领域击败前沿模型，以及在推理花费不足时就开始。这与本周“模型选择器被客户讨厌”的细节一起，说明企业真正想要的是稳定结果而非选择权。",
+          "citations": [
+            {
+              "sourceId": "S4",
+              "evidence": "Jeff puts that threshold somewhere between $10"
+            }
+          ]
+        },
+        {
+          "text": "多智能体方面，The Batch介绍的StateBridge用传递隐藏状态替代纯文本消息，在测试的每个模型上都提升了多智能体系统的平均表现，且无需收集训练数据或训练模型。但同一段资料也给出冷水：LatentMAS仅解决55.1%，低于单智能体的71.8%。我的判断是，多智能体不是默认更优，通信带宽的提升并不自动等于任务能力的提升，选型时应先做单智能体基线。",
+          "citations": [
+            {
+              "sourceId": "S3",
+              "evidence": "LatentMAS solved 55.1 percent, below a single"
+            }
+          ]
+        },
+        {
+          "text": "合规与本地化两条线也在收紧与铺开：AWS推出Bedrock可信访问API，把前沿模型的安全监控与数据留存统一到客户自己的账户中，并明确EFS下仅AWS内部自动化监控读取留存内容、不用于训练。同时Hugging Face上线llama.cpp在AMD Ryzen/Radeon上的基准面板，让本地推理的量化与构建差异可被逐项比较。对企业而言，前者关乎能否过审，后者关乎能否把成本压到可算清。",
+          "citations": [
+            {
+              "sourceId": "S7",
+              "evidence": "AWS operates EFS and the customer inputs"
+            },
+            {
+              "sourceId": "S5",
+              "evidence": "It lets you track prompt processing and"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "五、本周结论",
+      "paragraphs": [
+        {
+          "text": "把本周线索放在一起，我认为主线是“把AI产出接入可检验的回路”：社交推理靠模拟构造真值，量子算法靠Lean证明，蛋白质靠湿实验结合证据，设计靠可编辑代码，企业部署靠明确的成本阈值与合规边界。对使用者的直接影响是，评估一个模型或方案时，先问它的输出由谁来验证、以什么形式交付、失败时能否被定位；这比追逐榜单名次更能决定实际收益。",
+          "citations": [
+            {
+              "sourceId": "S1",
+              "evidence": "establishing a verifiable ground truth for nuanced,"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Verifiable Social Reasoning for LLM Assistants",
+      "sourceName": "Google Research",
+      "publishedAt": "2026-11-25",
+      "url": "https://research.google/blog/verifiable-social-reasoning-for-llm-assistants/"
+    },
+    {
+      "id": "S2",
+      "title": "Code-driven AI illustrations are more useful than images from dedicated image models",
+      "sourceName": "Simon Willison",
+      "publishedAt": "2026-11-28",
+      "url": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/"
+    },
+    {
+      "id": "S3",
+      "title": "Communicating Agents’ Thoughts: StateBridge Preserves Information In Text Messages",
+      "sourceName": "The Batch",
+      "publishedAt": "2026-11-27",
+      "url": "https://charonhub.deeplearning.ai/communicating-agents-thoughts/"
+    },
+    {
+      "id": "S4",
+      "title": "How Clay Builds GTM Agents — Jeff Barg, Head of AI",
+      "sourceName": "Latent.Space",
+      "publishedAt": "2026-11-26",
+      "url": "https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/"
+    },
+    {
+      "id": "S5",
+      "title": "Introducing the llama.cpp benchmark dashboard for AMD Ryzen and Radeon",
+      "sourceName": "Hugging Face",
+      "publishedAt": "2026-11-26",
+      "url": "https://huggingface.co/blog/ggml-org/llamacpp-amd-bench"
+    },
+    {
+      "id": "S6",
+      "title": "GPT-6 models demonstrate intrinsic protein-design capabilities",
+      "sourceName": "OpenAI",
+      "publishedAt": "2026-11-24",
+      "url": "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities"
+    },
+    {
+      "id": "S7",
+      "title": "Introducing the Amazon Bedrock Trusted Access API, with Enterprise Frontier Safeguards and Enterprise Data Controls for Claude models",
+      "sourceName": "AWS 机器学习博客",
+      "publishedAt": "2026-11-24",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-the-amazon-bedrock-trusted-access-api-with-anthropics-enterprise-frontier-safeguards-and-enterprise-data-controls/"
+    },
+    {
+      "id": "S8",
+      "title": "Finding faster quantum algorithms with agents and formal verification",
+      "sourceName": "Google DeepMind",
+      "publishedAt": "2026-11-23",
+      "url": "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/"
+    }
+  ],
+  "news": [
+    {
+      "text": "谷歌研究提出用多智能体模拟评估LLM助手的社会推理，框架以“用户中介现实”为原则，被评估模型不参与主要社交互动、无法亲眼观察事件，只与单一用户人格交互。",
+      "src": [
+        "S1"
+      ],
+      "ai": true
+    },
+    {
+      "text": "DeepMind的智能体团队用Lean形式化定理证明器证明量子算法结果，在惯性约束聚变相关计算上把所需计算成本降低11.8×，所需内存从5,650降至4,338个纠错量子比特。",
+      "src": [
+        "S8"
+      ],
+      "ai": true
+    },
+    {
+      "text": "OpenAI称GPT‑6系列模型仅用推理和代码即可设计新蛋白质结构与序列，不调用专门的生物学模型；实验室测试中基于GPT‑6.2设计的蛋白在五个靶点上显示结合证据。",
+      "src": [
+        "S6"
+      ],
+      "ai": true
+    }
+  ],
+  "watch": [
+    {
+      "text": "OpenAI关于GPT‑6蛋白质设计能力的结果来自其内部研究模型与预印本，实验室测试有Onava参与且专业模型仍参与提供序列和筛选候选，不能据此当作已证实的普遍结论。",
+      "src": [
+        "S6"
+      ],
+      "ai": true
+    },
+    {
+      "text": "Clay称客户讨厌其模型选择器，且其用LLM评判工具调用的评估方式漏掉了用户实际使用场景，这说明相关评估办法仍有限。",
+      "src": [
+        "S4"
+      ],
+      "ai": true
+    },
+    {
+      "text": "DeepMind承认即使算法改进，在科学模拟中运行这些算法仍会需要超出首批纠错量子计算机可能提供水平的计算资源，改进幅度不等于已可实用。",
+      "src": [
+        "S8"
+      ],
+      "ai": true
+    }
+  ],
+  "learn": [
+    {
+      "text": "评估助手社会推理时，可让被测模型只通过单一用户的主观叙述获取社交信息，并用可控人格认知滤镜（如自信与不自信切换）检验用户视角对推理的影响。",
+      "src": [
+        "S1"
+      ],
+      "ai": true
+    },
+    {
+      "text": "用智能体团队加形式化定理证明器（Lean）逐项证明结果，适用于无法在经典计算机或现有小型量子处理器上测试的资源密集型量子电路。",
+      "src": [
+        "S8"
+      ],
+      "ai": true
+    },
+    {
+      "text": "低成本试行降低模型成本的做法可先换用现成的开源权重模型，再在自有工具和查询上后训练更小的模型，直到其在这些任务上表现与Opus相当。",
+      "src": [
+        "S4"
+      ],
+      "ai": true
+    }
+  ],
+  "week": "2026-W48",
+  "weekStart": "2026-11-23",
+  "weekEnd": "2026-11-29",
+  "generatedAt": "2026-11-30T00:31:27.152048+00:00",
+  "model": "deepseek-flash",
+  "unavailableSources": []
+}

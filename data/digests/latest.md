@@ -1,48 +1,48 @@
-# AI Daily Radar 日报 - 2026-11-23
+# AI Daily Radar 日报 - 2026-11-30
 
-> 今日默认展示 161 条高质量情报，Top 10 已精选。来源健康：43/73 正常，29 暂无高价值内容，2 精选兜底，1 失败。
+> 今日默认展示 177 条高质量情报，Top 10 已精选。来源健康：47/73 正常，26 暂无高价值内容，2 精选兜底，0 失败。
 
 ## 今日必看 Top 10
 
 1. [【Andrej Karpathy】Auto-grading decade-old Hacker News discussions 结合 hindsight](https://karpathy.bearblog.dev/auto-grade-hn/)
    - 推荐理由：优先阅读：技术更新；来自核心追踪源。
    - 启发：对 AI 爱好者，建议把它放入本周趋势观察，看它是否代表新的工具用法或技术方向。
-   - 来源：Andrej Karpathy / 2026-11-23 / 技术更新
+   - 来源：Andrej Karpathy / 2026-11-30 / 技术更新
 
-2. [【Simon Willison】Select Styling Specimens](https://simonwillison.net/2026/Nov/22/select-styling/)
+2. [【Simon Willison】Code-driven AI illustrations are more useful than images 来自 dedicated image 模型](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/)
    - 推荐理由：优先阅读：技术更新；来自核心追踪源。
    - 启发：对 AI 爱好者，建议把它放入本周趋势观察，看它是否代表新的工具用法或技术方向。
-   - 来源：Simon Willison / 2026-11-23 / 技术更新
+   - 来源：Simon Willison / 2026-11-30 / 技术更新
 
-3. [【Simon Willison】llm-gemini 0.38.1](https://simonwillison.net/2026/Nov/20/llm-gemini/)
+3. [【Simon Willison】datasette-charts 0.4a0](https://simonwillison.net/2026/Nov/27/datasette-charts/)
+   - 推荐理由：优先阅读：AI应用方法；来自核心追踪源。
+   - 启发：建议将它当作方法论素材：重点看其工作流、提示词、Agent 编排或落地步骤是否能复用。
+   - 来源：Simon Willison / 2026-11-30 / AI应用方法
+
+4. [【Latent.Space】How Clay Builds GTM 智能体 — Jeff Barg, Head of AI](https://latent.space/p/how-clay-builds-gtm-agents-jeff-barg-head-of-ai/)
    - 推荐理由：优先阅读：技术更新；来自核心追踪源。
    - 启发：对 AI 爱好者，建议把它放入本周趋势观察，看它是否代表新的工具用法或技术方向。
-   - 来源：Simon Willison / 2026-11-23 / 技术更新
+   - 来源：Latent.Space / 2026-11-26 / 技术更新
 
-4. [【OpenAI】Perplexity 以及 Intelligence](https://openai.com/index/perplexity-and-intelligence)
+5. [【OpenAI】GPT-6 模型 demonstrate intrinsic protein-design capabilities](https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities)
    - 推荐理由：优先阅读：技术更新；来自核心追踪源。
    - 启发：对企业用户，建议关注它是否会带来新的 API、模型能力、集成方式或成本结构变化。
-   - 来源：OpenAI / 2026-11-22 / 技术更新
+   - 来源：OpenAI / 2026-11-24 / 技术更新
 
-5. [【OpenAI】Hebbia sees improvements in financial 研究 结合 GPT-6 Astra](https://openai.com/business/customer-stories/hebbia)
+6. [【Google DeepMind】Finding faster quantum algorithms 结合 智能体 以及 formal verification](https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/)
+   - 推荐理由：优先阅读：技术更新；来自核心追踪源。
+   - 启发：对企业用户，建议关注它是否会带来新的 API、模型能力、集成方式或成本结构变化。
+   - 来源：Google DeepMind / 2026-11-23 / 技术更新
+
+7. [【OpenAI】Hebbia sees improvements in financial 研究 结合 GPT-6 Astra](https://openai.com/business/customer-stories/hebbia)
    - 推荐理由：优先阅读：技术更新；来自核心追踪源。
    - 启发：对企业用户，建议关注它是否会带来新的 API、模型能力、集成方式或成本结构变化。
    - 来源：OpenAI / 2026-11-20 / 技术更新
 
-6. [【Google AI】Introducing Tool Retrieval in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/)
+8. [【Google AI】Introducing Tool Retrieval in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/)
    - 推荐理由：优先阅读：技术更新；来自核心追踪源。
    - 启发：对企业用户，建议关注它是否会带来新的 API、模型能力、集成方式或成本结构变化。
    - 来源：Google AI / 2026-11-19 / 技术更新
-
-7. [【Latent.Space】Scaling Linear’s GTM to $100M ARR — Cristina Cordova, COO](https://latent.space/p/linear-scaling/)
-   - 推荐理由：优先阅读：AI应用方法；来自核心追踪源。
-   - 启发：建议将它当作方法论素材：重点看其工作流、提示词、Agent 编排或落地步骤是否能复用。
-   - 来源：Latent.Space / 2026-11-19 / AI应用方法
-
-8. [【Latent.Space】Designing 面向 智能体 — Zeno Rocha, Resend](https://latent.space/p/resend/)
-   - 推荐理由：优先阅读：技术更新；来自核心追踪源。
-   - 启发：对 AI 爱好者，建议把它放入本周趋势观察，看它是否代表新的工具用法或技术方向。
-   - 来源：Latent.Space / 2026-11-10 / 技术更新
 
 9. [【Interconnects】How big is the open 模型 economy today?](https://www.interconnects.ai/p/how-well-can-we-measure-open-model)
    - 推荐理由：优先阅读：技术更新；来自核心追踪源。
@@ -57,39 +57,39 @@
 ## 7 天趋势雷达
 
 ### 公司热度
-- AWS 机器学习博客：28 条
-- OpenAI：26 条
-- Hugging Face：10 条
-- Google AI：6 条
-- Stability AI：2 条
-- Perplexity：1 条
+- Hugging Face：12 条
+- OpenAI：8 条
+- AWS 机器学习博客：2 条
+- Google Research：2 条
+- NVIDIA：1 条
 
 ### 模型热度
-- GPT：8 条
-- Gemini：7 条
-- Claude：5 条
+- Claude：6 条
+- Gemini：4 条
+- GPT：4 条
+- Llama：3 条
 
 ### 主题热度
-- Agent：23 条
-- Vibe Coding：12 条
-- 推理能力：11 条
-- 企业应用：8 条
-- Prompt：6 条
-- 开源模型：6 条
+- Agent：20 条
+- Vibe Coding：15 条
+- 推理能力：10 条
+- 开源模型：8 条
+- 多模态：3 条
+- Prompt：2 条
 
 ## 方法论与实战
-- [【AWS 机器学习博客】Meta ads is now available in AWS Quick](https://aws.amazon.com/blogs/machine-learning/meta-ads-is-now-available-in-aws-quick/)：建议将它当作方法论素材：重点看其工作流、提示词、Agent 编排或落地步骤是否能复用。
-- [【Hugging Face】Introducing harness adapters: adapt your favorite 模型 to your harness to improve performance 以及 cost](https://huggingface.co/blog/harness-adapters-at-scale)：建议将它当作方法论素材：重点看其工作流、提示词、Agent 编排或落地步骤是否能复用。
-- [【Latent.Space】Scaling Linear’s GTM to $100M ARR — Cristina Cordova, COO](https://latent.space/p/linear-scaling/)：建议将它当作方法论素材：重点看其工作流、提示词、Agent 编排或落地步骤是否能复用。
-- [【AWS 机器学习博客】来自 learning to leaderboard: How Cisco upskilled 1,200 engineers in agentic AI 结合 AWS AI League](https://aws.amazon.com/blogs/machine-learning/from-learning-to-leaderboard-how-cisco-upskilled-1200-engineers-in-agentic-ai-with-aws-ai-league/)：建议将它当作方法论素材：重点看其工作流、提示词、Agent 编排或落地步骤是否能复用。
-- [【Hugging Face】Time-Series 模型 in the Streamhouse: A New Frontier 以及 Use Cases](https://huggingface.co/blog/ibm-research/time-series-powered-streamhouse)：建议将它当作方法论素材：重点看其工作流、提示词、Agent 编排或落地步骤是否能复用。
+- [【Simon Willison】datasette-charts 0.4a0](https://simonwillison.net/2026/Nov/27/datasette-charts/)：建议将它当作方法论素材：重点看其工作流、提示词、Agent 编排或落地步骤是否能复用。
+- [【Simon Willison】GPT 6.2 Astra Solves a Historical Mystery](https://simonwillison.net/2026/Nov/24/astra-historical-mystery/)：建议将它当作方法论素材：重点看其工作流、提示词、Agent 编排或落地步骤是否能复用。
+- [【Cursor】Which AI 编程 智能体 send your data by default 以及 how to opt out](https://news.google.com/rss/articles/CBMikwFBVV95cUxQb0oydGpocTZfWW50T2VnZ3RZeExEWmJmWHNYLVluSUVhcjJZX1JNOTRVQXdyWlpIRG9oVUE3YXZpcm1QTlE0enRHbnpyTVN0ZV9ucFNjTEN6SC1NNVdqNC00M1F1Z04yNkt5a3dlbGZlOV80OGJpRjVla0RBNUdNTlppOFlocGZsMlJvTTN0V2tQMDA?oc=5)：建议将它当作方法论素材：重点看其工作流、提示词、Agent 编排或落地步骤是否能复用。
+- [【Claude Code】OpenGame: 25 Game Templates 面向 Claude Code, Codex (2026)](https://news.google.com/rss/articles/CBMipAFBVV95cUxPeWQzenFITFJYczZiWW5vM1BHUS1JVGdjbF9HcVR4VVJhTEpoYUdNTkQ2T2hiTmVJanA3eUJuelRRTUVTTnBrRlktNTNHUW9McXRfcU5BbzVETks3T2VHWGlzc2hyQUlzdkZQNlVmdFVraTV2VVVsX0loelRDNFdOSFpuczRZZUFxQWpVNFBIbXlwWFRNc0VpejZ0bWowQklIaGFBZA?oc=5)：建议将它当作方法论素材：重点看其工作流、提示词、Agent 编排或落地步骤是否能复用。
+- [【Hugging Face】Introducing the llama.cpp benchmark dashboard 面向 AMD Ryzen 以及 Radeon](https://huggingface.co/blog/ggml-org/llamacpp-amd-bench)：建议将它当作方法论素材：重点看其工作流、提示词、Agent 编排或落地步骤是否能复用。
 
 ## A级/一手来源观察
 - [【Andrej Karpathy】Auto-grading decade-old Hacker News discussions 结合 hindsight](https://karpathy.bearblog.dev/auto-grade-hn/)：Andrej Karpathy
-- [【Simon Willison】Select Styling Specimens](https://simonwillison.net/2026/Nov/22/select-styling/)：Simon Willison
-- [【Simon Willison】llm-gemini 0.38.1](https://simonwillison.net/2026/Nov/20/llm-gemini/)：Simon Willison
-- [【Simon Willison】Token fraud is here 以及 it’s BAD (YouTube)](https://simonwillison.net/2026/Nov/20/token-fraud-is-here-and-its-bad/)：Simon Willison
-- [【Simon Willison】llm-gemini 0.38](https://simonwillison.net/2026/Nov/18/llm-gemini/)：Simon Willison
+- [【Simon Willison】Code-driven AI illustrations are more useful than images 来自 dedicated image 模型](https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/)：Simon Willison
+- [【Simon Willison】datasette-charts 0.4a0](https://simonwillison.net/2026/Nov/27/datasette-charts/)：Simon Willison
+- [【Simon Willison】datasette-charts 0.3a0](https://simonwillison.net/2026/Nov/25/datasette-charts/)：Simon Willison
+- [【Simon Willison】Three LLM inflection points in twelve months](https://simonwillison.net/2026/Nov/24/llm-inflection-points/)：Simon Willison
 
 ## 阅读建议
 - 先读 Top 10，快速判断今天最值得跟进的模型、产品和方法论变化。
