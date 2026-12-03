@@ -1,9 +1,8 @@
 {
   "amazon": {
-    "state": "failed",
+    "state": "ok",
     "attemptedWeek": "2026-W49",
-    "shownWeek": "2026-W49",
-    "checkedAt": "2026-12-02T03:05:28.166361+00:00"
+    "checkedAt": "2026-12-02T23:31:45.989144+00:00"
   },
   "weekly": {
     "state": "ok",
