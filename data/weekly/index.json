@@ -1,6 +1,15 @@
 {
-  "updatedAt": "2026-11-30T00:31:27.153473+00:00",
+  "updatedAt": "2026-12-07T00:31:00.694702+00:00",
   "weeks": [
+    {
+      "week": "2026-W49",
+      "weekStart": "2026-11-30",
+      "weekEnd": "2026-12-06",
+      "title": "推理训练换挡、缓存不再清零：本周 AI 的工程学转向",
+      "subtitle": "从 commitment tuning 到会话中途改指令，本周的变化都指向同一件事：把成本花在刀刃上",
+      "sourceCount": 7,
+      "path": "./data/weekly/2026-W49.json"
+    },
     {
       "week": "2026-W48",
       "weekStart": "2026-11-23",
