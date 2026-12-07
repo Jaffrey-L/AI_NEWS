@@ -1,0 +1,255 @@
+{
+  "title": "推理训练换挡、缓存不再清零：本周 AI 的工程学转向",
+  "subtitle": "从 commitment tuning 到会话中途改指令，本周的变化都指向同一件事：把成本花在刀刃上",
+  "sections": [
+    {
+      "heading": "训练范式的松动：不再必须从“标注推理”起步",
+      "paragraphs": [
+        {
+          "text": "Google Research 本周提出的 commitment tuning 值得认真对待，因为它动的是推理模型后训练的标准配方。作者指出，常规做法是先 SFT 再 RLVR，但这两步为何必须按此顺序，一直是开放问题。他们提出的 JQ 损失族用单一参数 q 把 SFT 与 RLVR 连成一个连续谱：q 取 0 时等价于 RLVR，q 取 1 时则是把推理链当作隐变量边缘化后的对数似然。真正关键的是这一句：q 足够高时，模型可以只靠问答对学会推理。这意味着“必须有人工标注的推理轨迹”这一前置条件在原理上可以被绕过。",
+          "citations": [
+            {
+              "sourceId": "S1",
+              "evidence": "Why should these two stages run in"
+            },
+            {
+              "sourceId": "S1",
+              "evidence": "show that setting it high enough during"
+            }
+          ]
+        },
+        {
+          "text": "但这不是免费的午餐，文中对权衡说得很直白：高 q 能快速摆脱冷启动，却也会记住噪声；低 q 过滤噪声，却摆脱不了冷启动。换句话说，q 不是“越大越好”的新旋钮，而是一个在冷启动速度与噪声鲁棒性之间选边的刻度。我的判断是：这条路线对缺乏高质量推理标注的团队最有吸引力，但落地时必须先解决 q 的选取与噪声治理，否则容易得到“看起来很会推理、实际记住的是数据噪声”的模型。另外要分清：论文实验覆盖的是文本问答，其他高难度领域只是“设计上可用”，尚无本周证据支持。",
+          "citations": [
+            {
+              "sourceId": "S1",
+              "evidence": "High q escapes cold start fast but"
+            },
+            {
+              "sourceId": "S1",
+              "evidence": "Our experiments cover text"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "Agent 的账本：缓存、规模与端侧",
+      "paragraphs": [
+        {
+          "text": "Gemini API 本周预览的“会话中途改系统指令”看似小功能，实际击中的是长时 agent 的成本结构。过去开发者只能二选一：把新指令塞进用户消息以保住缓存，但这样它没有顶层系统指令的分量，还可能被用户模仿；或者直接重写系统指令与工具，代价是缓存失效、整段历史重算。现在通过 Interactions API 发送 system_input 步骤，新指令享有与顶层系统指令同等的权威，并优先于用户消息，而早期轮次仍留在缓存中。配合 previous_interaction_id 串联，多轮 agent 的轨迹也变得可审计。",
+          "citations": [
+            {
+              "sourceId": "S6",
+              "evidence": "Putting instructions in a user message: To"
+            },
+            {
+              "sourceId": "S6",
+              "evidence": "It carries the same authority as your"
+            }
+          ]
+        },
+        {
+          "text": "同一周，OpenAI 的客户故事给了 agent 平台另一侧的证据：Sierra 用 Codex 的 agent harness，一周内跑通端到端云 agent，并在三个月内让超过 90% 的员工用上内部平台 Pinecone。这些数字是厂商叙事，应打折看；但可迁移的经验是“别自建 harness”。团队把 Pinecone 接到 Codex app server 上管理工具、MCP 连接与线程，把工程容量留给数据隔离、评测等自家需求。对多数公司而言，本周的信号是：agent 的差异化越来越少在 harness 本身，而在你接上去的私有工具与权限边界。",
+          "citations": [
+            {
+              "sourceId": "S5",
+              "evidence": "His team wanted to move faster by"
+            },
+            {
+              "sourceId": "S5",
+              "evidence": "Using the Codex app server, it had"
+            }
+          ]
+        },
+        {
+          "text": "端侧也在被重新算账。Hugging Face 上发布的 Ash 直指一个被忽视的约束：语言模型可以住在数据中心，机器人模型通常不行，它得在机器人内部的电脑上每秒回答数次。原模型 π0.5 的 checkpoint 有 36.2 亿参数，塞进嵌入式硬件代价很高。Ash 走的是分析—压缩—用全尺寸教师模型蒸馏恢复—再针对弱项微调的路线。需要谨慎的是，文中性能数字来自发布方自己的运行，只宜当作方向性证据：小模型加针对性微调，正在成为物理 AI 的默认路径。",
+          "citations": [
+            {
+              "sourceId": "S4",
+              "evidence": "A language model can live in a"
+            },
+            {
+              "sourceId": "S4",
+              "evidence": "The compressed model is retrained with the"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "开发者侧：工具链在收敛，而非发散",
+      "paragraphs": [
+        {
+          "text": "Simon Willison 本周发布的 Datasette Agent 演示，提供了一个可试用的观察窗口：一个针对 SQLite 数据的 AI 助手，能分析探索数据，并与 Datasette Charts 集成，甚至可以要求 agent 在图上加注释来解释数据中的缺口。它本身不是重大发布，但指向一种务实的形态——把 agent 嵌进已有的数据工具与可视化流程，而不是另起一个聊天框。想验证 agent 在结构化数据上到底能干什么的人，可以直接去预览实例上试。",
+          "citations": [
+            {
+              "sourceId": "S3",
+              "evidence": "the AI assistant for Datasette that can"
+            },
+            {
+              "sourceId": "S3",
+              "evidence": "including asking the agent to add annotations"
+            }
+          ]
+        },
+        {
+          "text": "模型供给侧的另一个变化是 Mistral 在 GLM-5.4 上线当天即开始托管。该模型基于 Loop Transformer 架构，“在不增加参数的前提下增加推理深度”，并接受图像输入，可让 agent 从 UI 截图与架构图入手工作；定价与上一代持平，且托管方承诺零数据保留、EU 端点。这里要分清事实与推断：模型能力仍需独立评测，但“同价、多模态、可选用 EU 区域”这一组合，对成本敏感的编码与多步 agent 场景是具有现实吸引力的选项。",
+          "citations": [
+            {
+              "sourceId": "S8",
+              "evidence": "which adds reasoning depth without adding parameters"
+            },
+            {
+              "sourceId": "S8",
+              "evidence": "including zero data retention, EU endpoints, and"
+            }
+          ]
+        },
+        {
+          "text": "综合看这一周，三家大公司与开发者侧的动向其实在朝同一方向收敛：把稀缺资源从“全量重算”中解放出来。训练端是让梯度放大更集中（commitment q），推理端是让缓存跨越指令变更存活，端侧是让参数量让位于实时性，agent 平台则是把 harness 交给现成实现。我的判断是：2026 年底的竞争重点已从“模型能不能做”转向“每单位成本能做多少”，谁能把冷启动、缓存失效、参数冗余这三笔隐性开销压下去，谁就能在真实工作流里留下。",
+          "citations": [
+            {
+              "sourceId": "S1",
+              "evidence": ""
+            },
+            {
+              "sourceId": "S6",
+              "evidence": "This lets agents adapt to new rules"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Commitment tuning: Training reasoning models without annotated rationales",
+      "sourceName": "Google Research",
+      "publishedAt": "2026-12-04",
+      "url": "https://research.google/blog/commitment-tuning-training-reasoning-models-without-annotated-rationales/"
+    },
+    {
+      "id": "S3",
+      "title": "Datasette Agent",
+      "sourceName": "Simon Willison",
+      "publishedAt": "2026-12-05",
+      "url": "https://simonwillison.net/2026/Dec/5/datasette-agent/"
+    },
+    {
+      "id": "S4",
+      "title": "Ash: a leading Physical AI model built for the edge",
+      "sourceName": "Hugging Face",
+      "publishedAt": "2026-12-04",
+      "url": "https://huggingface.co/blog/MultiverseComputingCAI/ash-a-compact-robot-model"
+    },
+    {
+      "id": "S5",
+      "title": "Sierra completes 3 months of work in 2 days with Codex",
+      "sourceName": "OpenAI",
+      "publishedAt": "2026-12-04",
+      "url": "https://openai.com/business/customer-stories/sierra-internal-ai-codex"
+    },
+    {
+      "id": "S6",
+      "title": "Introducing mid-conversation instructions in the Gemini API",
+      "sourceName": "Google AI",
+      "publishedAt": "2026-12-03",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-mid-conversation-updates/"
+    },
+    {
+      "id": "S7",
+      "title": "How do you scale employee-built AI agents across the business? Lessons from BDO USA",
+      "sourceName": "Microsoft AI",
+      "publishedAt": "2026-12-03",
+      "url": "https://www.microsoft.com/en-us/microsoft-cloud/blog/general/2026/12/03/how-do-you-scale-employee-built-ai-agents-across-the-business-lessons-from-bdo-usa/"
+    },
+    {
+      "id": "S8",
+      "title": "GLM-5.4 is now available on Mistral Cloud, on day zero.",
+      "sourceName": "Mistral AI",
+      "publishedAt": "2026-12-02",
+      "url": "https://mistral.ai/news/glm-5-4/"
+    }
+  ],
+  "news": [
+    {
+      "text": "Gemini API 预览版新增对话中途更新系统指令或工具的能力，且能保持提示缓存不变。",
+      "src": [
+        "S6"
+      ],
+      "ai": true
+    },
+    {
+      "text": "GLM-5.4 上线 Mistral Cloud 首日即提供，称其是首个基于 Loop Transformer 架构构建的模型。",
+      "src": [
+        "S8"
+      ],
+      "ai": true
+    },
+    {
+      "text": "Datasette Agent 作为 Datasette 的 AI 助手提供视频介绍，演示与 Datasette Charts 集成、可让代理为图表添加注释。",
+      "src": [
+        "S3"
+      ],
+      "ai": true
+    }
+  ],
+  "watch": [
+    {
+      "text": "Sierra 用 Codex 把三个月工作压缩到两天的说法来自企业客户故事，具体为构建基于角色的访问控制对比估算。",
+      "src": [
+        "S5"
+      ],
+      "ai": true
+    },
+    {
+      "text": "Ash 的“领先”定位与基准成绩来自厂商自己的运行对比，其参数规模与延迟数据有具体测量条件限定。",
+      "src": [
+        "S4"
+      ],
+      "ai": true
+    },
+    {
+      "text": "BDO USA 的代理规模化经验被概括为赋能员工、衡量影响并推广，但摘录未给出具体结论或数据。",
+      "src": [
+        "S7"
+      ],
+      "ai": true
+    }
+  ],
+  "learn": [
+    {
+      "text": "把监督微调与可验证奖励强化学习统一为受 commitment 参数 q 索引的损失族，q 取 0 到 1。",
+      "src": [
+        "S1"
+      ],
+      "ai": true
+    },
+    {
+      "text": "对话中途变更指令的做法：传上一轮 ID，并在输入数组的 user_input 前放 system_input 步骤，同时保持顶层 system_instruction 不变以维持缓存前缀有效。",
+      "src": [
+        "S6"
+      ],
+      "ai": true
+    },
+    {
+      "text": "压缩机器人模型的可复用流程：先做张量网络分析确定各部分可压缩程度，再按组件选技术压缩，随后以全尺寸模型为教师重训复原行为。",
+      "src": [
+        "S4"
+      ],
+      "ai": true
+    }
+  ],
+  "week": "2026-W49",
+  "weekStart": "2026-11-30",
+  "weekEnd": "2026-12-06",
+  "generatedAt": "2026-12-07T00:31:00.692449+00:00",
+  "model": "deepseek-flash",
+  "unavailableSources": [
+    "Arvid Kahl",
+    "Danny Postma",
+    "The Batch"
+  ]
+}
