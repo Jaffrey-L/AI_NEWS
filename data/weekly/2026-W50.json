@@ -1,0 +1,235 @@
+{
+  "title": "智能体从“能聊”走向“能干”：本周的真正变化不在榜单，而在工作方式",
+  "subtitle": "AWS 把长时智能体的循环做成托管服务，OpenAI 用持久模式让模型“上一整天班”，博主则开始教模型自己录视频交付",
+  "sections": [
+    {
+      "heading": "AWS：把智能体最难的部分收走，剩下的是你的工具和数据",
+      "paragraphs": [
+        {
+          "text": "本周最值得细读的不是某个新模型，而是 AWS 对“智能体到底难在哪”的重新划分。它明确把 agent loop、沙箱和会话状态管理定义为此前每个团队都要自己写的脏活，现在改为托管：开发者只需定义模型、系统提示和可用工具，运行环境仍在自己控制的 AgentCore runtime 或自有算力上。这个分工的实际含义是，采用智能体的门槛从“会搭循环”降为“会定义任务和工具”，但代价是对运行环境命名和会话生命周期的显式管理。",
+          "citations": [
+            {
+              "sourceId": "S1",
+              "evidence": "Teams that build agents write and run"
+            }
+          ]
+        },
+        {
+          "text": "该文对“模型不记忆、每次调用都重发整段对话”的直白说明，也提醒读者不要把会话记忆与模型记忆混为一谈。长任务之所以贵、之所以容易跑偏，根源就在这里；托管服务降低的是工程复杂度，不是推理成本。对实际使用者的影响是：设计提示时要假定每一轮都从零开始阅读全部历史，精简工具返回结果比堆更多上下文更有价值。",
+          "citations": [
+            {
+              "sourceId": "S1",
+              "evidence": "The model keeps no memory between calls,"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "OpenAI：Astra 的卖点不是更聪明，而是“能连续干”",
+      "paragraphs": [
+        {
+          "text": "本周 OpenAI 发布 GPT-6.3 Astra，官方与媒体叙事都把重点放在纠正 GPT-6.2 的口碑，而非单纯刷榜。最具实操意义的改动是持久模式取代了原来的努力等级，允许模型在单一任务上连续工作至 24 小时，并且在需要写高性能内核的基准上，从最大努力切换到持久模式后通过率由 60.8% 升至 76.5%。这说明延长时间并不只是“多跑一会儿”，而是改变了模型自迭代的深度。",
+          "citations": [
+            {
+              "sourceId": "S3",
+              "evidence": "going from max effort to persistent took"
+            }
+          ]
+        },
+        {
+          "text": "判断上，我认为这一周最被低估的信息是定价策略：API 维持 6.2 价格、单任务成本约降至三分之一、订阅额度扩大三倍。当长时智能体的瓶颈从智能转向账单时，团队才会真正把“让模型跑一整天”纳入常规流程。不过资料也显示社区对持久模式评价不一，需要重新学习任务组织方式，因此短期内更稳妥的做法是从明确、可验证的中等任务入手，而非直接放开全天候无人值守。",
+          "citations": [
+            {
+              "sourceId": "S3",
+              "evidence": "While reviews are mixed on the new"
+            }
+          ]
+        },
+        {
+          "text": "Mazda 的案例则给出了长时智能体在工程场景的样子：Astra 自主建模、划分网格、跑碰撞仿真并依据结果迭代形状；在空气动力学上自行重塑前脸面板、运行 OpenFOAM 并分析气流，约 24 小时内测试数十个设计，找到局部压力亏损比量产件低 12.8% 的方案。这比任何演示视频都更能说明持久模式的价值——它是一个会自己设定下一轮实验的优化循环。",
+          "citations": [
+            {
+              "sourceId": "S5",
+              "evidence": "In about 24 hours, it tested dozens"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "两位博主：一个在测模型能力，一个在补工具链缺口",
+      "paragraphs": [
+        {
+          "text": "Simon Willison 对 Astra 的实测提供了重要细节：在 Sora 已退役的情况下，Astra 生成动画视频靠的是代码加图像生成，先产出参考图再合成动画，而不是端到端视频模型。这意味着“视频能力”的质量上限很大程度受制于图像工具与代码执行的可靠性，评测时不应把动画效果直接归因于单一模型。",
+          "citations": [
+            {
+              "sourceId": "S2",
+              "evidence": "Unsurprisingly, the answer is code, combined with"
+            }
+          ]
+        },
+        {
+          "text": "他同一天发布的 shot-scraper video 则代表另一种更务实的方向：把“让智能体自己录制工作过程”做成命令行工具，YAML 动作序列的格式刻意设计成方便模型先读帮助再写脚本。两篇放在一起看，我的判断是：本周真正的能力跃迁不在于模型会做什么，而在于围绕模型的脚手架开始为模型而设计，交付物从聊天记录变成可回放的视频和可复用的脚本。",
+          "citations": [
+            {
+              "sourceId": "S8",
+              "evidence": "The format is designed to be easy"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "另两条值得留意的线索",
+      "paragraphs": [
+        {
+          "text": "Google 允许 Ultra 订阅在 Amp、OpenCode、OpenClaw 等第三方编码智能体中使用，反映出一个趋势：前沿模型的竞争开始转向“入口之争”，用户未必在官方界面里使用模型。对团队而言，这意味着选型时要同时评估模型与所用智能体外壳的兼容性和限额规则。",
+          "citations": [
+            {
+              "sourceId": "S6",
+              "evidence": "Use your Google AI Ultra plan with"
+            }
+          ]
+        },
+        {
+          "text": "NVIDIA 公开 Nemotron 训练数据的做法，则从供给端提供了另一种开放路径：其模型在开放度指数上得分，并被指出是少数公开训练数据的模型家族。结合本周智能体基础设施与模型能力的推进，我认为开放数据对使用者的短期影响有限，但它决定了未来能否在自有环境中复现和微调长时智能体所需的行为。",
+          "citations": [
+            {
+              "sourceId": "S4",
+              "evidence": "identified Nemotron as the only model family"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "Introducing Claude Managed Agents for Amazon Bedrock (preview)",
+      "sourceName": "AWS 机器学习博客",
+      "publishedAt": "2026-12-11",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-claude-managed-agents-for-amazon-bedrock-preview/"
+    },
+    {
+      "id": "S2",
+      "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+      "sourceName": "Simon Willison",
+      "publishedAt": "2026-12-13",
+      "url": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/"
+    },
+    {
+      "id": "S3",
+      "title": "[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/video, incredible at 3D rendering, persistent mode",
+      "sourceName": "Latent.Space",
+      "publishedAt": "2026-12-12",
+      "url": "https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/"
+    },
+    {
+      "id": "S4",
+      "title": "The Open Data Behind Nemotron Models",
+      "sourceName": "Hugging Face",
+      "publishedAt": "2026-12-10",
+      "url": "https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models"
+    },
+    {
+      "id": "S5",
+      "title": "How Mazda and OpenAI are rethinking automotive design with Astra",
+      "sourceName": "OpenAI",
+      "publishedAt": "2026-12-09",
+      "url": "https://openai.com/index/mazda-openai-automotive-design-astra"
+    },
+    {
+      "id": "S6",
+      "title": "Try your Google AI Ultra plan in eligible coding agents",
+      "sourceName": "Google AI",
+      "publishedAt": "2026-12-09",
+      "url": "https://blog.google/innovation-and-ai/technology/developers-tools/google-ai-ultra-eligible-coding-agents/"
+    },
+    {
+      "id": "S8",
+      "title": "shot-scraper video, to help agents make videos of their work (Datasette Advent Day 13)",
+      "sourceName": "Simon Willison",
+      "publishedAt": "2026-12-13",
+      "url": "https://simonwillison.net/2026/Dec/13/shot-scraper-video/"
+    }
+  ],
+  "news": [
+    {
+      "text": "OpenAI 发布 GPT-6.3 Astra，官方称其为面向编码、专业工作和设计的“新旗舰模型”，并称是“迄今最快的前沿模型”。",
+      "src": [
+        "S3"
+      ],
+      "ai": true
+    },
+    {
+      "text": "Amazon Bedrock 推出 Claude Managed Agents 预览版，客户可构建和运行长时间自主运行的代理，由 AWS 运营服务并处理数据。",
+      "src": [
+        "S1"
+      ],
+      "ai": true
+    },
+    {
+      "text": "OpenAI 与 Mazda 合作：Astra 在约 24 小时内测试数十个设计，找到一款局部压力亏损比量产面板低 12.8% 的方案。",
+      "src": [
+        "S5"
+      ],
+      "ai": true
+    }
+  ],
+  "watch": [
+    {
+      "text": "Astra 的持久模式评价不一，这是需要重新学习的用法，不能视为已证实的普遍提升。",
+      "src": [
+        "S3"
+      ],
+      "ai": true
+    },
+    {
+      "text": "Astra 生成视频的能力来自代码与静态图像生成模型组合；文章称图像生成工具未公开底层图像模型的确切版本，作者只是推测。",
+      "src": [
+        "S2"
+      ],
+      "ai": true
+    },
+    {
+      "text": "Nemotron 发布的数据只是训练所用数据的一个子集，图像数据发布的是标注和指向源图像的指针，并非完整数据。",
+      "src": [
+        "S4"
+      ],
+      "ai": true
+    }
+  ],
+  "learn": [
+    {
+      "text": "代理循环可复用做法：应用发任务，模型决定下一步并请求工具，工具返回结果，重复直到返回答案；由于模型调用间不留记忆，每次调用需重发任务、各工具请求与结果构成的完整对话。",
+      "src": [
+        "S1"
+      ],
+      "ai": true
+    },
+    {
+      "text": "shot-scraper video 用 YAML 描述对网站执行的一系列动作并录制视频，格式设计为便于代理先读取 --help 输出学习语法后编写。",
+      "src": [
+        "S8"
+      ],
+      "ai": true
+    },
+    {
+      "text": "Mazda 案例中的迭代方法：从简单初始形状出发，让模型自主设计与网格划分、运行仿真，分析结果后据此迭代下一轮设计。",
+      "src": [
+        "S5"
+      ],
+      "ai": true
+    }
+  ],
+  "week": "2026-W50",
+  "weekStart": "2026-12-07",
+  "weekEnd": "2026-12-13",
+  "generatedAt": "2026-12-14T00:31:13.038916+00:00",
+  "model": "deepseek-flash",
+  "unavailableSources": [
+    "The Batch"
+  ]
+}
