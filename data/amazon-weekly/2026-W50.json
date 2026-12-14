@@ -1,0 +1,514 @@
+{
+  "week": "2026-W50",
+  "date": "2026-12-13",
+  "cards": {
+    "news": [
+      {
+        "text": "亚马逊正在开发一系列搭载新一代人工智能助手Alexa的移动设备，预计从2027年开始陆续推出。",
+        "src": [
+          "A1"
+        ],
+        "ai": true
+      },
+      {
+        "text": "亚马逊宣布将于2027年推出葡萄牙站Amazon.pt，并同步向葡萄牙本土及海外企业开放准备工作；已在Amazon.es销售的商家可直接通过现有卖家账户为Amazon.pt准备商品。",
+        "src": [
+          "A2"
+        ],
+        "ai": true
+      }
+    ],
+    "watch": [
+      {
+        "text": "USTR于12月3日发布Section 301拟议行动通知：约2121项HTS条目适用最高10%额外关税，约77项完全豁免，其余未列入附件的中国原产商品最高可加征20%。",
+        "src": [
+          "A3"
+        ],
+        "ai": true
+      },
+      {
+        "text": "黑五网一后卖家面临爆款是否续投、未售库存处理及2027年Q1新品下单时点等资金安排问题；亚马逊卖家贷款计划单笔额度最高可达1000万美元。",
+        "src": [
+          "A8"
+        ],
+        "ai": true
+      },
+      {
+        "text": "Ozon将“11.11”和“黑色星期五”连续安排在10月22日至12月2日，活动期间平台整体交易额同比增长1.6倍。",
+        "src": [
+          "A9"
+        ],
+        "ai": true
+      }
+    ],
+    "learn": [
+      {
+        "text": "亚马逊新卖家资质审核需上传商业文件与法定代表人身份证明、完成面部照片或视频核验、上传银行对账单，审核过程通常需要2-5个工作日。",
+        "src": [
+          "A15"
+        ],
+        "ai": true
+      }
+    ]
+  },
+  "sources": [
+    {
+      "id": "A1",
+      "title": "亚马逊计划明年推出多款AI便携硬件设备-AMZ123跨境导航",
+      "sourceName": "AMZ123",
+      "publishedAt": "2026-12-11",
+      "url": "https://www.amz123.com/t/uTeyyCvJ",
+      "summary": "亚马逊正在开发一系列搭载新一代人工智能助手Alexa的移动设备，预计从2027年开始陆续推出。",
+      "evidenceScope": "body",
+      "bucket": "news",
+      "alsoBuckets": []
+    },
+    {
+      "id": "A2",
+      "title": "亚马逊明年将推出葡萄牙站-AMZ123跨境导航",
+      "sourceName": "AMZ123",
+      "publishedAt": "2026-12-11",
+      "url": "https://www.amz123.com/t/YxiiXPzU",
+      "summary": "亚马逊将于2027年推出葡萄牙站Amazon.pt，并同步向葡萄牙本土及海外企业开放准备工作，邀请商家提前注册、上架商品，为新站点上线做准备。",
+      "evidenceScope": "body",
+      "bucket": "news",
+      "alsoBuckets": []
+    },
+    {
+      "id": "A3",
+      "title": "冬汛叠加罢工预警，欧洲供应链承压，12月第2周物流怎么发？-AMZ123跨境导航",
+      "sourceName": "AMZ123",
+      "publishedAt": "2026-12-07",
+      "url": "https://www.amz123.com/t/JI8ChmYE",
+      "summary": "风浪再大，也要发货",
+      "evidenceScope": "body",
+      "bucket": "watch",
+      "alsoBuckets": []
+    },
+    {
+      "id": "A4",
+      "title": "明年1月起，亚马逊澳洲站将上调FBA配送费等费用-AMZ123跨境导航",
+      "sourceName": "AMZ123",
+      "publishedAt": "2026-12-08",
+      "url": "https://www.amz123.com/t/YXbssCnc",
+      "summary": "2027年1月1日起，亚马逊澳洲站将上调亚马逊物流（FBA）、多渠道配送（MCF）、商品销售佣金、库存仓储费、超龄库存附加费以及Amazon Easy Ship配送费等。",
+      "evidenceScope": "body",
+      "bucket": "watch",
+      "alsoBuckets": []
+    },
+    {
+      "id": "A5",
+      "title": "亚马逊DPV更新！多家机构一键比价，合规验证更省心",
+      "sourceName": "雨果网／雨果跨境",
+      "publishedAt": "2026-12-09",
+      "url": "https://www.cifnews.com/article/190597",
+      "summary": "",
+      "evidenceScope": "body",
+      "bucket": "watch",
+      "alsoBuckets": []
+    },
+    {
+      "id": "A6",
+      "title": "2027年1月19日起！亚马逊迎来两项Listing合规-AMZ123跨境导航",
+      "sourceName": "AMZ123",
+      "publishedAt": "2026-12-10",
+      "url": "https://www.amz123.com/t/d6sY95UM",
+      "summary": "12月10日，亚马逊卖家平台发布两项Listing功能更新，分别涉及商品图片合规检查和视频上传入口。一个把图片问题提前到上传环节发现，一个减少视频上传的操作步骤。对于经常上新、批量改图或依靠视频提升转化的卖家，这两项变化都值得提前了解。1月19日起，上传图片时实时检查自2027年1月19日起，卖家创建或编辑Listing时，系统将对上传的商品图片提供实时合规反馈。该功能将应用于管理库存、图片管理器、发布商品等卖家平台工具。图片存在问题时，系统会说明原因，方便卖家在Listin",
+      "evidenceScope": "body",
+      "bucket": "watch",
+      "alsoBuckets": []
+    },
+    {
+      "id": "A7",
+      "title": "Naver拟新建10个物流中心，扩大快速配送范围-AMZ123跨境导航",
+      "sourceName": "AMZ123",
+      "publishedAt": "2026-12-11",
+      "url": "https://www.amz123.com/t/4RWCEuWL",
+      "summary": "韩国电商Naver宣布，加速布局自营物流，计划到2030年在韩国全国新建约10个大型物流中心，并引入人工智能和机器人技术，逐步建立由自己统一管理的物流体系。",
+      "evidenceScope": "body",
+      "bucket": "watch",
+      "alsoBuckets": []
+    },
+    {
+      "id": "A8",
+      "title": "黑五网一之后，亚马逊卖家如何做好年末资金规划？",
+      "sourceName": "雨果网／雨果跨境",
+      "publishedAt": "2026-12-08",
+      "url": "https://www.cifnews.com/article/190579",
+      "summary": "黑五网一后，亚马逊卖家新一轮的支出又来了！",
+      "evidenceScope": "body",
+      "bucket": "watch",
+      "alsoBuckets": []
+    },
+    {
+      "id": "A9",
+      "title": "Ozon公布双11黑五战报，整体交易额同比增长1.6倍-AMZ123跨境导航",
+      "sourceName": "AMZ123",
+      "publishedAt": "2026-12-08",
+      "url": "https://www.amz123.com/t/3mZvDv4d",
+      "summary": "俄罗斯电商平台Ozon公布2026年“11.11”和“黑色星期五”大促成绩。与往年集中在单日的促销不同，今年Ozon将两场大型活动连续安排在10月22日至12月2日。活动期间，平台整体交易额同比增长1.6倍，新增注册用户达到250万，其中77.5万人已经完成首次下单。",
+      "evidenceScope": "body",
+      "bucket": "watch",
+      "alsoBuckets": []
+    },
+    {
+      "id": "A10",
+      "title": "亚马逊暂停纽约配送站建设，11处物流设施或受新法案影响-AMZ123跨境导航",
+      "sourceName": "AMZ123",
+      "publishedAt": "2026-12-07",
+      "url": "https://www.amz123.com/t/1piYrwBm",
+      "summary": "随着纽约市议会审议《配送保护法案》（Delivery Protection Act），亚马逊已暂停推进布鲁克林以外的皇后区和布朗克斯两处配送站项目，并制定了一项名为“Project Onyx”的内部应急计划，评估纽约市至少11处配送设施可能受到的影响。",
+      "evidenceScope": "body",
+      "bucket": "watch",
+      "alsoBuckets": []
+    },
+    {
+      "id": "A11",
+      "title": "注意！美国新关税来临，这些出口美国商品将受影响-AMZ123跨境导航",
+      "sourceName": "AMZ123",
+      "publishedAt": "2026-12-07",
+      "url": "https://www.amz123.com/t/DBYAy5yR",
+      "summary": "12月4日起生效",
+      "evidenceScope": "body",
+      "bucket": "watch",
+      "alsoBuckets": []
+    },
+    {
+      "id": "A12",
+      "title": "玩具赛道风险更新！亚马逊月销10K+的爆款专利已生效！",
+      "sourceName": "雨果网／雨果跨境",
+      "publishedAt": "2026-12-11",
+      "url": "https://www.cifnews.com/article/190607",
+      "summary": "",
+      "evidenceScope": "body",
+      "bucket": "watch",
+      "alsoBuckets": []
+    },
+    {
+      "id": "A13",
+      "title": "还在等德国VAT？波兰仓已开卖！跨信通双十二合规礼包立减千元！",
+      "sourceName": "雨果网／雨果跨境",
+      "publishedAt": "2026-12-11",
+      "url": "https://www.cifnews.com/article/190612",
+      "summary": "",
+      "evidenceScope": "body",
+      "bucket": "watch",
+      "alsoBuckets": []
+    },
+    {
+      "id": "A14",
+      "title": "欧盟拟对跨境电商包裹增收第三项费用-AMZ123跨境导航",
+      "sourceName": "AMZ123",
+      "publishedAt": "2026-12-11",
+      "url": "https://www.amz123.com/t/iaBleIV9",
+      "summary": "欧盟委员会提出计划强化电商平台对商品安全的责任，如果新方案落地，跨境网购商品将面临第三项费用。",
+      "evidenceScope": "body",
+      "bucket": "watch",
+      "alsoBuckets": []
+    },
+    {
+      "id": "A15",
+      "title": "【收藏】2027亚马逊新卖家资质审核（SIV）全攻略",
+      "sourceName": "雨果网／雨果跨境",
+      "publishedAt": "2026-12-11",
+      "url": "https://www.cifnews.com/article/190623",
+      "summary": "",
+      "evidenceScope": "body",
+      "bucket": "learn",
+      "alsoBuckets": []
+    }
+  ],
+  "article": {
+    "title": "亚马逊本周：澳洲费用上调与新Listing合规倒计时",
+    "subtitle": "澳洲站多项费用2027年起上调；图片与视频合规工具1月上线；DPV支持多家机构比价",
+    "sections": [
+      {
+        "heading": "政策与合规",
+        "paragraphs": [
+          {
+            "text": "亚马逊澳洲站宣布自2027年1月1日起分阶段调整多项费用，FBA和MCF配送费将新增2.2%的燃油及物流相关附加费。判断：卖家需将附加费计入2027年初的定价与利润测算，具体适用以卖家后台费率为准。",
+            "citations": [
+              {
+                "sourceId": "A4",
+                "evidence": "自2027年1月1日起，亚马逊将在澳大利亚站FBA和MCF的配送费用基础上加收2.2%的燃油及物流相关附加费。"
+              }
+            ]
+          },
+          {
+            "text": "同一公告还涉及销售佣金、FBA配送费、库存仓储费、超龄库存附加费和Easy Ship配送费的调整，时间点在2027年2月1日及2月15日不等。判断：澳洲站卖家应分阶段核对成本变化，而非按单一日期一刀切。",
+            "citations": [
+              {
+                "sourceId": "A4",
+                "evidence": "此次调整将从2027年1月1日起分阶段实施，涉及亚马逊物流（FBA）、多渠道配送（MCF）、商品销售佣金、库存仓储费、超龄库存附加费以及Amazon Easy Ship配送费等。"
+              }
+            ]
+          },
+          {
+            "text": "商品合规方面，亚马逊直接验证（DPV）新增一次性向多家TIC机构询价的流程，卖家可在同一政策下勾选多个ASIN统一提交，报价有效期不少于30天。判断：这有助于缩短合规验证比价时间，但测试或验证仍须按平台要求完成。",
+            "citations": [
+              {
+                "sourceId": "A5",
+                "evidence": "在亚马逊直接验证（DPV）里，您可以在卖家平台一次向多家机构询价，比完价再下单。"
+              }
+            ]
+          },
+          {
+            "text": "Listing端，自2027年1月19日起，卖家创建或编辑Listing时，系统将对上传的商品图片提供实时合规反馈，并可能尝试提供AI生成的修正图片。判断：卖家应提前检查主图白底与实物一致性，AI修正图仍需人工复核。",
+            "citations": [
+              {
+                "sourceId": "A6",
+                "evidence": "自2027年1月19日起，卖家创建或编辑Listing时，系统将对上传的商品图片提供实时合规反馈。"
+              }
+            ]
+          },
+          {
+            "text": "视频上传入口也简化，卖家可在编辑Listing时直接上传购物视频，但审核最长可能需要7个工作日，通过后通常还需3天显示。判断：有视频计划的卖家应至少提前10个工作日准备，避免错过活动窗口。",
+            "citations": [
+              {
+                "sourceId": "A6",
+                "evidence": "视频审核最长可能需要7个工作日；审核通过后，通常还需3天才能显示在商品详情页。"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "物流与费用",
+        "paragraphs": [
+          {
+            "text": "美国贸易政策方面，USTR于12月3日发布Section 301拟议行动通知，将约2121项HTS条目归入附件A适用最高10%额外关税，约77项归入附件B完全豁免，其余未列入附件的中国原产商品最高可加征20%。判断：美国站卖家应尽快核对HS编码对应的附件与豁免状态。",
+            "citations": [
+              {
+                "sourceId": "A3",
+                "evidence": "美东时间12月3日，USTR在《联邦公报》发布Section 301拟议行动通知。这次不是统一加征，而是分三层："
+              },
+              {
+                "sourceId": "A3",
+                "evidence": "约77项归入附件B，完全豁免本次额外关税，以玩具、儿童用品等日用消费品为主；"
+              }
+            ]
+          },
+          {
+            "text": "美国针对多晶硅及其衍生产品的新进口措施已于12月4日生效，涉及额外从价关税和最低进口价格机制，部分产品适用15%额外税率。判断：涉及光伏类产品的出口企业需按产品成分、原产地和税则编码重新核算综合成本。",
+            "citations": [
+              {
+                "sourceId": "A11",
+                "evidence": "美国针对多晶硅及其衍生产品实施的新一轮进口调整措施已于当地时间12月4日正式生效。"
+              },
+              {
+                "sourceId": "A11",
+                "evidence": "部分产品适用15%的额外从价税率；英国相关产品适用10%的额外税率。"
+              }
+            ]
+          },
+          {
+            "text": "欧洲方向，法国CGT下属海事工会自12月2日起发起全国性拖轮罢工，覆盖16个主要港口，首轮72小时；意大利12月4日24小时铁路罢工影响海铁联运衔接。判断：本周涉及法国和意大利港口的货物应主动确认靠泊与提还箱排期，预留2至3天顺延。",
+            "citations": [
+              {
+                "sourceId": "A3",
+                "evidence": "12月2日起，法国CGT下属海事工会发起的全国性拖轮罢工覆盖16个主要港口，首轮72小时，且工会保留了无限期延长的权利。"
+              },
+              {
+                "sourceId": "A3",
+                "evidence": "意大利12月4日的24小时铁路罢工则作用于中欧班列的海铁联运衔接端，热那亚和的里雅斯特方向的提还箱节奏顺延2至3天。"
+              }
+            ]
+          },
+          {
+            "text": "美西港口方面，截至12月1日长滩港等待铁路装运超过9天的进口箱占比升至35.9%，铁路段排期不确定性仍存。判断：需经铁路中转到内陆仓的货物，提柜前应先确认实际装车排期，必要时评估卡车直送或短期仓储过渡。",
+            "citations": [
+              {
+                "sourceId": "A3",
+                "evidence": "截至12月1日，长滩港等待铁路装运的进口箱中，等待超过9天的占比升至35.9%，而11月17日这一数字是19.2%，两周内近乎翻倍。"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "平台与行业",
+        "paragraphs": [
+          {
+            "text": "亚马逊宣布将于2027年推出葡萄牙站Amazon.pt，已在西班牙站销售的商家可直接通过现有卖家账户准备商品，新卖家也可通过西班牙站卖家平台注册。判断：有意布局葡萄牙市场的卖家可提前准备，但具体上线日期、品类和配送政策尚未公布，不宜过度前置投入。",
+            "citations": [
+              {
+                "sourceId": "A2",
+                "evidence": "亚马逊宣布将于2027年推出葡萄牙站Amazon.pt，并同步向葡萄牙本土及海外企业开放准备工作，邀请商家提前注册、上架商品，为新站点上线做准备。"
+              },
+              {
+                "sourceId": "A2",
+                "evidence": "已经在Amazon.es（西班牙站）销售的商家，可以直接通过现有卖家账户，为Amazon.pt准备商品；尚未入驻的新卖家也可以通过西班牙站卖家平台注册。"
+              }
+            ]
+          },
+          {
+            "text": "亚马逊设备业务计划从2027年起推出搭载新一代Alexa的移动AI硬件，将Alexa+能力从家庭场景延伸到个人移动场景。判断：这是平台侧的产品方向，对多数卖家暂无直接操作影响，但可能影响未来语音购物入口的交互方式。",
+            "citations": [
+              {
+                "sourceId": "A1",
+                "evidence": "亚马逊正在开发一系列搭载新一代人工智能助手Alexa的移动设备，预计从2027年开始陆续推出。"
+              }
+            ]
+          },
+          {
+            "text": "欧盟委员会提出《欧洲产品法案》，拟强化电商平台对商品安全的责任，并计划对从欧盟以外远程销售进口的商品征收一项新费用。判断：该费用仍处提案阶段，金额和实施细则未定，但欧盟责任主体和数字产品护照要求值得卖家提前关注。",
+            "citations": [
+              {
+                "sourceId": "A14",
+                "evidence": "欧盟委员会提出《欧洲产品法案》（European Product Act），计划强化电商平台对商品安全的责任，并通过新增费用为进口商品检查提供资金。"
+              },
+              {
+                "sourceId": "A14",
+                "evidence": "目前，费用标准尚未公布。"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "卖家实践",
+        "paragraphs": [
+          {
+            "text": "年末资金规划方面，有卖家案例显示，大促后热销款补货与滞销库存清仓需要分开决策，回款慢与供应商尾款、物流费用和下一批采购款之间存在时间错配。判断：卖家应按产品线真实动销和现金流安排补货与广告，而非统一追加或全面收缩。",
+            "citations": [
+              {
+                "sourceId": "A8",
+                "evidence": "黑五网一期间卖得最好的几个产品，库存已几乎见底，12月仍是旺季，快速补货能否延续热销？如若不能，补过去的货就可能从“畅销库存”变成“资金占用”。"
+              },
+              {
+                "sourceId": "A8",
+                "evidence": "旺季回款还没到账，新一轮补货支出和广告费用却已摆在眼前；"
+              }
+            ]
+          },
+          {
+            "text": "专利风险方面，5款儿童玩具美国外观专利于2026年12月1日下证，涉及玩具飞艇、泡泡机、相机和飞镖豆袋等产品，专利号分别为US D1158455 S、US D1158447 S、US D1158441 S、US D1158405 S、US D1158430 S。判断：玩具类卖家应逐项核对在售链接与上述外观专利的视觉相似性。",
+            "citations": [
+              {
+                "sourceId": "A12",
+                "evidence": "5款儿童玩具Children Toy美国外观专利刚下证，整体视觉效果相似均存在侵权风险，卖家一定要提前核对，避免链接下架、店铺受影响。"
+              },
+              {
+                "sourceId": "A12",
+                "evidence": "专利号：US D1158455 S"
+              },
+              {
+                "sourceId": "A12",
+                "evidence": "专利号：US D1158447 S"
+              },
+              {
+                "sourceId": "A12",
+                "evidence": "专利号：US D1158441 S"
+              },
+              {
+                "sourceId": "A12",
+                "evidence": "专利号：US D1158405 S"
+              },
+              {
+                "sourceId": "A12",
+                "evidence": "专利号：US D1158430 S"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "heading": "本周判断",
+        "paragraphs": [
+          {
+            "text": "本周卖家需优先处理三件事：一是澳洲站费用调整从2027年1月1日起实施2.2%附加费，后续佣金和仓储费分阶段跟进，适用边界以澳洲站卖家后台为准；二是美国Section 301拟议行动和12月4日已生效的多晶硅措施，需按HS编码和产品成分逐项核对；三是2027年1月19日起图片实时合规反馈上线，视频审核最长7个工作日，有上新计划的卖家应提前排期。",
+            "citations": [
+              {
+                "sourceId": "A4",
+                "evidence": "自2027年1月1日起，亚马逊将在澳大利亚站FBA和MCF的配送费用基础上加收2.2%的燃油及物流相关附加费。"
+              },
+              {
+                "sourceId": "A3",
+                "evidence": "应立即对照附件A、附件B，逐一核对HS编码对应的税率与豁免状态；"
+              },
+              {
+                "sourceId": "A6",
+                "evidence": "自2027年1月19日起，卖家创建或编辑Listing时，系统将对上传的商品图片提供实时合规反馈。"
+              }
+            ]
+          }
+        ]
+      }
+    ],
+    "sources": [
+      {
+        "id": "A1",
+        "title": "亚马逊计划明年推出多款AI便携硬件设备-AMZ123跨境导航",
+        "sourceName": "AMZ123",
+        "publishedAt": "2026-12-11",
+        "url": "https://www.amz123.com/t/uTeyyCvJ"
+      },
+      {
+        "id": "A2",
+        "title": "亚马逊明年将推出葡萄牙站-AMZ123跨境导航",
+        "sourceName": "AMZ123",
+        "publishedAt": "2026-12-11",
+        "url": "https://www.amz123.com/t/YxiiXPzU"
+      },
+      {
+        "id": "A3",
+        "title": "冬汛叠加罢工预警，欧洲供应链承压，12月第2周物流怎么发？-AMZ123跨境导航",
+        "sourceName": "AMZ123",
+        "publishedAt": "2026-12-07",
+        "url": "https://www.amz123.com/t/JI8ChmYE"
+      },
+      {
+        "id": "A4",
+        "title": "明年1月起，亚马逊澳洲站将上调FBA配送费等费用-AMZ123跨境导航",
+        "sourceName": "AMZ123",
+        "publishedAt": "2026-12-08",
+        "url": "https://www.amz123.com/t/YXbssCnc"
+      },
+      {
+        "id": "A5",
+        "title": "亚马逊DPV更新！多家机构一键比价，合规验证更省心",
+        "sourceName": "雨果网／雨果跨境",
+        "publishedAt": "2026-12-09",
+        "url": "https://www.cifnews.com/article/190597"
+      },
+      {
+        "id": "A6",
+        "title": "2027年1月19日起！亚马逊迎来两项Listing合规-AMZ123跨境导航",
+        "sourceName": "AMZ123",
+        "publishedAt": "2026-12-10",
+        "url": "https://www.amz123.com/t/d6sY95UM"
+      },
+      {
+        "id": "A8",
+        "title": "黑五网一之后，亚马逊卖家如何做好年末资金规划？",
+        "sourceName": "雨果网／雨果跨境",
+        "publishedAt": "2026-12-08",
+        "url": "https://www.cifnews.com/article/190579"
+      },
+      {
+        "id": "A11",
+        "title": "注意！美国新关税来临，这些出口美国商品将受影响-AMZ123跨境导航",
+        "sourceName": "AMZ123",
+        "publishedAt": "2026-12-07",
+        "url": "https://www.amz123.com/t/DBYAy5yR"
+      },
+      {
+        "id": "A12",
+        "title": "玩具赛道风险更新！亚马逊月销10K+的爆款专利已生效！",
+        "sourceName": "雨果网／雨果跨境",
+        "publishedAt": "2026-12-11",
+        "url": "https://www.cifnews.com/article/190607"
+      },
+      {
+        "id": "A14",
+        "title": "欧盟拟对跨境电商包裹增收第三项费用-AMZ123跨境导航",
+        "sourceName": "AMZ123",
+        "publishedAt": "2026-12-11",
+        "url": "https://www.amz123.com/t/iaBleIV9"
+      }
+    ],
+    "generatedAt": "2026-12-13T23:31:32.916365+00:00",
+    "model": "deepseek-flash"
+  },
+  "model": "deepseek-flash"
+}
