@@ -1,98 +1,98 @@
-# AI Daily Radar 日报 - 2026-12-14
+# AI Daily Radar 日报 - 2026-12-21
 
-> 今日默认展示 157 条高质量情报，Top 10 已精选。来源健康：49/73 正常，23 暂无高价值内容，2 精选兜底，1 失败。
+> 今日默认展示 164 条高质量情报，Top 10 已精选。来源健康：48/73 正常，24 暂无高价值内容，2 精选兜底，1 失败。
 
 ## 今日必看 Top 10
 
 1. [【Andrej Karpathy】Auto-grading decade-old Hacker News discussions 结合 hindsight](https://karpathy.bearblog.dev/auto-grade-hn/)
    - 推荐理由：优先阅读：技术更新；来自核心追踪源。
    - 启发：对 AI 爱好者，建议把它放入本周趋势观察，看它是否代表新的工具用法或技术方向。
-   - 来源：Andrej Karpathy / 2026-12-14 / 技术更新
+   - 来源：Andrej Karpathy / 2026-12-21 / 技术更新
 
-2. [【Simon Willison】shot-scraper 视频, to help 智能体 make videos of their work (Datasette Advent Day 13)](https://simonwillison.net/2026/Dec/13/shot-scraper-video/)
+2. [【Simon Willison】How datasette.io (以及 the Datasette advent calendar) are built on top of Datasette (Advent Day 19)](https://simonwillison.net/2026/Dec/19/datasette-io/)
    - 推荐理由：优先阅读：技术更新；来自核心追踪源。
    - 启发：对 AI 爱好者，建议把它放入本周趋势观察，看它是否代表新的工具用法或技术方向。
-   - 来源：Simon Willison / 2026-12-14 / 技术更新
+   - 来源：Simon Willison / 2026-12-21 / 技术更新
 
-3. [【Simon Willison】GPT-6.3 Astra is a beast at 视频 creation 以及 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)
+3. [【Simon Willison】datasette-enrichments-re2 0.2a0](https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/)
+   - 推荐理由：优先阅读：重要功能更新；来自核心追踪源。
+   - 启发：对 AI 爱好者，建议把它放入本周趋势观察，看它是否代表新的工具用法或技术方向。
+   - 来源：Simon Willison / 2026-12-21 / 重要功能更新
+
+4. [【Interconnects】Anthropic’s guardrails against open science will rapidly increase AI risk](https://www.interconnects.ai/p/anthropics-guardrails-against-open)
    - 推荐理由：优先阅读：技术更新；来自核心追踪源。
    - 启发：对 AI 爱好者，建议把它放入本周趋势观察，看它是否代表新的工具用法或技术方向。
-   - 来源：Simon Willison / 2026-12-14 / 技术更新
+   - 来源：Interconnects / 2026-12-19 / 技术更新
 
-4. [【Latent.Space】[AINews] GPT-6.3 Astra: OpenAI's 11th Birthday gift is smarter, 3x cheaper cost per task, native audio/视频, incredible at 3D rendering, persistent mode](https://latent.space/p/ainews-template-substack-style-c0d3c3f9f64c1b07/)
+5. [【Latent.Space】[AINews] Live Duplex AI 来自 OpenAI, Google, 以及 Thinking Machines, under minimum wage! Plus: Atlassian CEO pod](https://latent.space/p/ainews-gpt-live-1-2/)
    - 推荐理由：优先阅读：技术更新；来自核心追踪源。
    - 启发：对 AI 爱好者，建议把它放入本周趋势观察，看它是否代表新的工具用法或技术方向。
-   - 来源：Latent.Space / 2026-12-12 / 技术更新
+   - 来源：Latent.Space / 2026-12-19 / 技术更新
 
-5. [【Latent.Space】Inside Lovable: Engineering the $13B Vibe 编程 Machine — A Latent Space × Syntax.fm Special](https://latent.space/p/lovable/)
-   - 推荐理由：优先阅读：技术更新；来自核心追踪源。
-   - 启发：对 AI 爱好者，建议把它放入本周趋势观察，看它是否代表新的工具用法或技术方向。
-   - 来源：Latent.Space / 2026-12-10 / 技术更新
-
-6. [【OpenAI】How Mazda 以及 OpenAI are rethinking automotive design 结合 Astra](https://openai.com/index/mazda-openai-automotive-design-astra)
+6. [【Google AI】Google’s 2026 year in review: 研究 breakthroughs 面向 the agentic era](https://blog.google/innovation-and-ai/technology/ai/2026-google-year-in-review/)
    - 推荐理由：优先阅读：技术更新；来自核心追踪源。
    - 启发：对企业用户，建议关注它是否会带来新的 API、模型能力、集成方式或成本结构变化。
-   - 来源：OpenAI / 2026-12-09 / 技术更新
+   - 来源：Google AI / 2026-12-18 / 技术更新
 
-7. [【Interconnects】My recent talks on the state of post-训练 & open 模型](https://www.interconnects.ai/p/my-recent-talks-on-the-state-of-post)
+7. [【OpenAI】How a small wealth firm puts ChatGPT, Codex, 以及 dots to work](https://openai.com/business/customer-stories/abundance-wealth-counselors)
+   - 推荐理由：优先阅读：技术更新；来自核心追踪源。
+   - 启发：对企业用户，建议关注它是否会带来新的 API、模型能力、集成方式或成本结构变化。
+   - 来源：OpenAI / 2026-12-18 / 技术更新
+
+8. [【OpenAI】AI use is accelerating. So is the gap between companies.](https://openai.com/index/enterprise-ai-in-2027)
+   - 推荐理由：优先阅读：技术更新；来自核心追踪源。
+   - 启发：对企业用户，建议关注它是否会带来新的 API、模型能力、集成方式或成本结构变化。
+   - 来源：OpenAI / 2026-12-15 / 技术更新
+
+9. [【Latent.Space】How Harbor Became the Standard 面向 AI 智能体 Evals — Alex Shaw, Manifest](https://latent.space/p/harbor/)
    - 推荐理由：优先阅读：技术更新；来自核心追踪源。
    - 启发：对 AI 爱好者，建议把它放入本周趋势观察，看它是否代表新的工具用法或技术方向。
-   - 来源：Interconnects / 2026-11-30 / 技术更新
+   - 来源：Latent.Space / 2026-12-15 / 技术更新
 
-8. [【Google DeepMind】Finding faster quantum algorithms 结合 智能体 以及 formal verification](https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/)
+10. [【Google DeepMind】Finding faster quantum algorithms 结合 智能体 以及 formal verification](https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/)
    - 推荐理由：优先阅读：技术更新；来自核心追踪源。
    - 启发：对企业用户，建议关注它是否会带来新的 API、模型能力、集成方式或成本结构变化。
    - 来源：Google DeepMind / 2026-11-23 / 技术更新
 
-9. [【OpenAI】Hebbia sees improvements in financial 研究 结合 GPT-6 Astra](https://openai.com/business/customer-stories/hebbia)
-   - 推荐理由：优先阅读：技术更新；来自核心追踪源。
-   - 启发：对企业用户，建议关注它是否会带来新的 API、模型能力、集成方式或成本结构变化。
-   - 来源：OpenAI / 2026-11-20 / 技术更新
-
-10. [【Google AI】Introducing Tool Retrieval in the Gemini API](https://blog.google/innovation-and-ai/technology/developers-tools/gemini-api-tool-retrieval/)
-   - 推荐理由：优先阅读：技术更新；来自核心追踪源。
-   - 启发：对企业用户，建议关注它是否会带来新的 API、模型能力、集成方式或成本结构变化。
-   - 来源：Google AI / 2026-11-19 / 技术更新
-
 ## 7 天趋势雷达
 
 ### 公司热度
-- AWS 机器学习博客：28 条
+- AWS 机器学习博客：32 条
+- OpenAI：18 条
 - Hugging Face：13 条
-- OpenAI：13 条
-- Google AI：4 条
-- Perplexity：3 条
-- Cohere：2 条
+- Google AI：6 条
+- DeepSeek：4 条
+- Anthropic：2 条
 
 ### 模型热度
-- Claude：6 条
-- GPT：5 条
-- Gemini：4 条
-- Llama：3 条
-- Grok：2 条
+- GPT：7 条
+- Claude：5 条
+- Gemini：3 条
+- DeepSeek：2 条
+- Grok：1 条
 - Qwen：1 条
 
 ### 主题热度
-- Agent：42 条
-- Vibe Coding：15 条
-- 多模态：11 条
-- 开源模型：10 条
+- Agent：40 条
+- Vibe Coding：25 条
+- 企业应用：11 条
 - 推理能力：10 条
-- 企业应用：8 条
+- 开源模型：9 条
+- Prompt：5 条
 
 ## 方法论与实战
-- [【Claude Code】This is the free, 开源 编程 智能体 I use instead of Claude Code - How-To Geek](https://news.google.com/rss/articles/CBMinAFBVV95cUxNcU5kYmJXSHdYV1pKQl91VUZud25oY3NCMGEyQmV4UHd2Qjc1dFdycVFiTnp4M0tabE42djhtQThOMTFCbklqUVRYbHBBZm92SEhlNm81UWdaS1Z5ZnVBRWd0bTFkay1jd1U1eDZNc3ZpN0tzN2tUYnd4QkEwY0tiMVE5WHJIa2ZXUk8wdzVmbVNjblExTXM0cHlrVGU?oc=5)：建议将它当作方法论素材：重点看其工作流、提示词、Agent 编排或落地步骤是否能复用。
-- [【Enterprise Agents】5 企业应用 AI 智能体 Worth Bringing to the Desktop](https://news.google.com/rss/articles/CBMimgFBVV95cUxOLUVsb0tmcmY0NmJodUNlbkpXaTBIWlQ5c1hfVkFxazBwM1NTdjNCay1CM1JUQnRXa1Y0UHdtaE1sTXBOd3FGT3A0Sk0zd28wcXFwZXdLZ2pxSEcwcVE3Njk1LVFvNkowR0Z3bWxDWEZMNFlnVVJ6UFYyXy1qWUpMaHlGTkQxdllXWVBrVVFUMURLSW1Udk13aWFn?oc=5)：建议将它当作方法论素材：重点看其工作流、提示词、Agent 编排或落地步骤是否能复用。
-- [【Cursor】Codex vs Cursor: Which to Use Now That Cursor Is Grok Build](https://news.google.com/rss/articles/CBMiTEFVX3lxTE1SazZWeTdSRDVRWlU3dFFxV2pEcXFaSXBNSXF2dkdVa0o5TU1NcnJILTQ5VzAyV1M1M3d1OWIyXzhVbkRJZ3lFRGNnamU?oc=5)：建议将它当作方法论素材：重点看其工作流、提示词、Agent 编排或落地步骤是否能复用。
-- [【Hugging Face】The Open Data Behind Nemotron 模型](https://huggingface.co/blog/nvidia/open-data-behind-nemotron-models)：建议将它当作方法论素材：重点看其工作流、提示词、Agent 编排或落地步骤是否能复用。
-- [【Vibe Coding】来自 提示词 to Solution: The Platform Behind 30,000 AI-Built Apps at Uber](https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWZmJxNHkxOWtjSVd6RXVJYl92MzlfNHVheGlFT1NjWVVyTDk4Z05TaEdRbDBpY3ZHZGQ4YUtlQTBZeHJCVjdrZnhINHBFSmhjMktKM21DS3B4SXM?oc=5)：建议将它当作方法论素材：重点看其工作流、提示词、Agent 编排或落地步骤是否能复用。
+- [【Simon Willison】UK mountains in the Grand Canyon](https://simonwillison.net/2026/Dec/17/fits-in-grand-canyon/)：建议将它当作方法论素材：重点看其工作流、提示词、Agent 编排或落地步骤是否能复用。
+- [【Claude Code】Cinetic 开源 Motion Design Skill Surges to 4,837 GitHub Stars as AI 编程 智能体 Turn Briefs Into Launch Films](https://news.google.com/rss/articles/CBMidkFVX3lxTE9TOEp5dm9Cc0hDeERETEhYdFg2MUNFNHBOQmFlSFNCSEwxYnNVX1BjZ2lwUWVtMW1uU092Y09Zc1hNZzlTekFscVh6Ry0tTFFHWlFkTjFKSG93RjRFYmdLZXI5UTJwajJ2QXFfcEJCSGR4a0ZHcUE?oc=5)：建议将它当作方法论素材：重点看其工作流、提示词、Agent 编排或落地步骤是否能复用。
+- [【Hugging Face】Arabic ASR 结合 NVIDIA Nemotron 3.5 Transcribe: Why the 提示词 Language Matters](https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts)：建议将它当作方法论素材：重点看其工作流、提示词、Agent 编排或落地步骤是否能复用。
+- [【Hugging Face】The finest Qwen4 harness adapters: a single LoRA adapter 面向 efficient agentic 编程 at every reasoning level](https://huggingface.co/blog/qwen4-harness-adapters)：建议将它当作方法论素材：重点看其工作流、提示词、Agent 编排或落地步骤是否能复用。
+- [【Cursor】Perplexity moves into vibe 编程 结合 its rival to Claude Code 以及 Cursor](https://news.google.com/rss/articles/CBMisAFBVV95cUxOTlRmZFJyNVFDUnRTbHBHZVpuTUlSVkFRM19QV2ZwYURoNnhPb0o2b1dveEdfTHpFNXhkMXplWk41Q1VSUlRKb0FIMDlnWllxNEh4THdNVmg1SmJiWlBmZ2tkY0RxMERHeFFZaW1hamloUTFndE94SEdzcTdnaEo3c1BMYllUWVNza05OVnJuaHp1aGEtU3ViN3F0NGl4SEVuRmNPTW5VQ0hlOUpSOGNhRQ?oc=5)：建议将它当作方法论素材：重点看其工作流、提示词、Agent 编排或落地步骤是否能复用。
 
 ## A级/一手来源观察
 - [【Andrej Karpathy】Auto-grading decade-old Hacker News discussions 结合 hindsight](https://karpathy.bearblog.dev/auto-grade-hn/)：Andrej Karpathy
-- [【Simon Willison】shot-scraper 视频, to help 智能体 make videos of their work (Datasette Advent Day 13)](https://simonwillison.net/2026/Dec/13/shot-scraper-video/)：Simon Willison
-- [【Simon Willison】GPT-6.3 Astra is a beast at 视频 creation 以及 3D modeling](https://simonwillison.net/2026/Dec/13/astra-is-a-beast/)：Simon Willison
-- [【Simon Willison】Adding GraphQL support to Datasette, 以及 assembling queries 结合 Datasette 智能体 (Advent Day 11)](https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/)：Simon Willison
-- [【Simon Willison】GPT-6.3 Astra](https://simonwillison.net/2026/Dec/11/gpt-63-astra/)：Simon Willison
+- [【Simon Willison】How datasette.io (以及 the Datasette advent calendar) are built on top of Datasette (Advent Day 19)](https://simonwillison.net/2026/Dec/19/datasette-io/)：Simon Willison
+- [【Simon Willison】datasette-enrichments-re2 0.2a0](https://simonwillison.net/2026/Dec/17/datasette-enrichments-re2/)：Simon Willison
+- [【Simon Willison】Datasette Enrichments (Datasette Advent Day 16)](https://simonwillison.net/2026/Dec/16/datasette-enrichments/)：Simon Willison
+- [【Simon Willison】datasette-enrichments 0.7a0](https://simonwillison.net/2026/Dec/16/datasette-enrichments/)：Simon Willison
 
 ## 阅读建议
 - 先读 Top 10，快速判断今天最值得跟进的模型、产品和方法论变化。
