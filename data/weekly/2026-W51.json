@@ -1,0 +1,192 @@
+{
+  "title": "当模型开始“看”和“听”，知识边界成为新战场",
+  "subtitle": "本周真正值得聊的，是交互形态的跃迁，以及谁有权定义“可被学习”的清单。",
+  "sections": [
+    {
+      "heading": "交互范式：从回合制到连续在场",
+      "paragraphs": [
+        {
+          "text": "本周最密集的发布不在生图或推理，而在“实时交互”这条线上。OpenAI、Google、Thinking Machines 在三天内连续放出三个实时交互模型，竞争标准从单轮质量转向了能否连续地看、听、说。Latent Space 的综述按时间线整理了这轮发布，并描述了新架构的分工：“The system card describes a frontend that sees, listens and speaks and can hand off requests to a backend reasoning model.”这意味着前端负责感知与打断，后端负责复杂推理，两者解耦。对开发者而言，最实用的接口变化是“speech_eagerness setting controls how readily the model intervenes”——模型插话的积极程度变成可调参数，这意味着语音应用的体验控制权从模型手里部分归还给了应用层。这不是又一次跑分刷新，而是人机对话从“一问一答”走向“随时在场”的工程化起点。",
+          "citations": [
+            {
+              "sourceId": "S3",
+              "evidence": "The system card describes a frontend that"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "现实感：企业落地已越过“省时间”，进入“造工具”",
+      "paragraphs": [
+        {
+          "text": "如果说实时交互是产品形态的变化，OpenAI 本周发布的小型财富管理公司案例则展示了使用方式的迁移。Abundance Wealth Counselors 的路径从用 ChatGPT 做行政杂务起步，逐步走到让团队自己构建工具：“Today, his team also builds tools with Codex, while his dot , Cayde, helps him stay on top of it all.”更值得注意的细节是工作流的演化方式：他们先让 AI 跑通一个自动化，再用 AI 帮忙把这段流程改造成 Python 脚本，“Ryan later refined it with ChatGPT’s help into a Python script that no longer needed an AI API call on each run.”这一节骨眼比任何宣传口号都更能说明 AI 在中小机构的真实价值——模型不是被永久嵌入作为运行时依赖，而是充当一次性的脚手架，把自动化沉淀为可重复、无推理成本的确定性代码。AI 在这里的产出不只是省下的工时，还包括业务自己的工程能力。",
+          "citations": [
+            {
+              "sourceId": "S1",
+              "evidence": "Today, his team also builds tools with"
+            },
+            {
+              "sourceId": "S1",
+              "evidence": "Ryan later refined it with ChatGPT’s help"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "治理信号：谁有权说“这块知识请停止学习”",
+      "paragraphs": [
+        {
+          "text": "本周最具争议的一步来自 Anthropic。据 Interconnects 的报道，其针对先进模型的限制范围相当激进：“we’ll block work on LLM pretraining data, tokenizers, model architectures, optimizers, and scaling, at all model sizes.”也就是说，把预训练数据、分词器、架构、优化器和扩展定律这类基础研究列为禁区，而 RL 与 kernel 相关的工作暂时保留。作者对此的判断很直接：这是一次“把梯子抽上去”的尝试，且以对中国的安全担忧为出发点之一。文章也承认 AI 正越来越擅长发现让自身更强的算法，而这些发现“hard to keep under wraps”。我的判断是，这条政策能否持续取决于执行细节与同行是否跟进，而不取决于道德论证的充分性；但目前能确认的只有一件事：头部实验室正把“知识扩散的速度”本身当作可变参数来管理，这在以往的技术发布中从未出现。",
+          "citations": [
+            {
+              "sourceId": "S2",
+              "evidence": "we’ll block work on LLM pretraining data,"
+            },
+            {
+              "sourceId": "S2",
+              "evidence": "When such algorithms are discovered, they’re hard"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "工程现实：门槛降低，但“正确的错”仍在",
+      "paragraphs": [
+        {
+          "text": "与治理层面的收缩相对，本周的工程工具方向都在做同一件事：把原本需要工程团队介入的环节交给代理。Google Research 推出的 Model Specializer 让领域专家只给出数据路径和自然语言目标，由系统完成数据检查、提示优化与微调。它必须面对的问题很具体：“A simple mistake in data splitting might cause data leakage”，这类方法论错误恰恰是委托式开发最易被忽略的风险。Hugging Face 上关于阿拉伯语转录的实测给出了同类提醒：同一模型、同一音频，仅把指令从英文换成阿拉伯语，错误率就出现明显差异，“On one Arabic recording, the English prompt produced text in Tamil script.”工具越自动化，语言、格式这些“软”细节越容易被当作不重要而跳过，但它们直接决定输出是否可用。AWS 把 GLM 5.4 纳入 Amazon Bedrock，则从分发侧印证了趋势：“You can now use it through managed, pay-per-token inference APIs without operating model-serving infrastructure.”模型供给正在变成按量计费的普通云服务，选型空间变大，但治理和评估的责任同步落回使用方。",
+          "citations": [
+            {
+              "sourceId": "S5",
+              "evidence": "A simple mistake in data splitting might"
+            },
+            {
+              "sourceId": "S8",
+              "evidence": "On one Arabic recording, the English prompt"
+            },
+            {
+              "sourceId": "S6",
+              "evidence": "You can now use it through managed,"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "heading": "判断",
+      "paragraphs": [
+        {
+          "text": "把本周放在一起看，三条线索其实指向同一个变化：AI 的单位正从“回答”变成“在场”，从“调用”变成“委托”，从“公开知识”变成“可管理的知识”。对实际使用者而言，最直接的启示不是追逐新模型，而是重新审视自己的工作流边界——哪些环节适合让代理连续介入，哪些环节应尽早沉淀为不含推理依赖的确定性代码，以及当模型供应商开始对“能学什么”设限时，你的技术选型里有多少是不可替代的单一来源。实时交互让体验更自然，功能变便宜，治理变模糊；这三件事同时发生，才是本周真正的主题。",
+          "citations": [
+            {
+              "sourceId": "S3",
+              "evidence": "the original speech-to-text → LLM → text-to-speech"
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "title": "How a small wealth firm puts ChatGPT, Codex, and dots to work",
+      "sourceName": "OpenAI",
+      "publishedAt": "2026-12-18",
+      "url": "https://openai.com/business/customer-stories/abundance-wealth-counselors"
+    },
+    {
+      "id": "S2",
+      "title": "Anthropic’s guardrails against open science will rapidly increase AI risk",
+      "sourceName": "Interconnects",
+      "publishedAt": "2026-12-19",
+      "url": "https://www.interconnects.ai/p/anthropics-guardrails-against-open"
+    },
+    {
+      "id": "S3",
+      "title": "[AINews] Live Duplex AI from OpenAI, Google, and Thinking Machines, under minimum wage! Plus: Atlassian CEO pod",
+      "sourceName": "Latent.Space",
+      "publishedAt": "2026-12-19",
+      "url": "https://latent.space/p/ainews-gpt-live-1-2/"
+    },
+    {
+      "id": "S5",
+      "title": "Beyond the bottleneck: Rapid AI prototyping with Model Specializer",
+      "sourceName": "Google Research",
+      "publishedAt": "2026-12-18",
+      "url": "https://research.google/blog/beyond-the-bottleneck-rapid-ai-prototyping-with-model-specializer/"
+    },
+    {
+      "id": "S6",
+      "title": "Introducing GLM 5.4 on Amazon Bedrock",
+      "sourceName": "AWS 机器学习博客",
+      "publishedAt": "2026-12-18",
+      "url": "https://aws.amazon.com/blogs/machine-learning/introducing-glm-5-4-on-amazon-bedrock/"
+    },
+    {
+      "id": "S8",
+      "title": "Arabic ASR with NVIDIA Nemotron 3.5 Transcribe: Why the Prompt Language Matters",
+      "sourceName": "Hugging Face",
+      "publishedAt": "2026-12-18",
+      "url": "https://huggingface.co/blog/nvidia/nemotron-transcribe-arabic-prompts"
+    }
+  ],
+  "news": [
+    {
+      "text": "OpenAI、Google 和 Thinking Machines 在三天内发布了三个实时交互模型，其中 GPT-Live-1.2 在基准测试中表现突出。",
+      "src": [
+        "S3"
+      ],
+      "ai": true
+    },
+    {
+      "text": "Model Specializer 是一个实验性自主智能体研究系统，可让领域专家通过自动数据检查、提示优化和微调来适配 LLM。",
+      "src": [
+        "S5"
+      ],
+      "ai": true
+    },
+    {
+      "text": "GLM 5.4 现已在 Amazon Bedrock 上提供，可通过托管、按 token 付费的推理 API 使用，无需运维模型服务基础设施。",
+      "src": [
+        "S6"
+      ],
+      "ai": true
+    }
+  ],
+  "watch": [
+    {
+      "text": "Anthropic 计划阻止 LLM 预训练数据、分词器、模型架构、优化器和规模等方面的研究，但原文指出这还是粗糙的工具，可能造成附带损害，且未来可能增加更多限制。",
+      "src": [
+        "S2"
+      ],
+      "ai": true
+    },
+    {
+      "text": "关于阿拉伯语指令可降低词错误率的发现，原文指出英语指令和阿拉伯语指令的实验使用了不同的硬件，这限制了跨排行榜比较的直接性。",
+      "src": [
+        "S8"
+      ],
+      "ai": true
+    }
+  ],
+  "learn": [
+    {
+      "text": "在准备访谈视频时，可先向 ChatGPT 说明受访者、观众和希望观众获得什么，并提供新嘉宾背景及需回避的话题（如政治或近期已讨论的内容），让多个智能体协作生成综合资料包。",
+      "src": [
+        "S1"
+      ],
+      "ai": true
+    }
+  ],
+  "week": "2026-W51",
+  "weekStart": "2026-12-14",
+  "weekEnd": "2026-12-20",
+  "generatedAt": "2026-12-21T00:31:26.312045+00:00",
+  "model": "deepseek-flash",
+  "unavailableSources": [
+    "The Batch"
+  ]
+}
