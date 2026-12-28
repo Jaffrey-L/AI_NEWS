@@ -2,11 +2,11 @@
   "latest": "data/digests/latest.md",
   "digests": [
     {
-      "date": "2026-12-21",
-      "path": "data/digests/2026-12-21.md",
+      "date": "2026-12-28",
+      "path": "data/digests/2026-12-28.md",
       "itemCount": 164,
       "topStoryCount": 10,
-      "generatedAt": "2026-12-21T00:30:48.940707+00:00"
+      "generatedAt": "2026-12-28T00:30:53.426706+00:00"
     }
   ]
 }
